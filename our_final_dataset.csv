@@ -1,0 +1,500 @@
+directorName,averageRating,imdbNumVotes,imdbType,runtimeMinutes,genres,title,rating,release_year,user_rating_score,recommendation_count,has_score,rating_order,rating_age,with_parents_control,is_tv,is_violence,is_language,is_scary,is_sexual,is_drug,is_adult_content,country,type,date_added,trend,duration
+Burt Gillett,7.5,7522,short,9,"Animation,Comedy,Family",Disney Animation Collection: Vol. 2: Three Little Pigs,TV-G,2009.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,,,,,
+Hamilton Luske,7.6,4412,short,29,"Adventure,Animation,Comedy",Disney Animation Collection: Vol. 1: Mickey and the Beanstalk,TV-G,2009.0,-1,3,False,0,0,0,1,False,False,False,False,False,False,,,,,
+Phil Weinstein,6.0,5954,video,76,"Adventure,Animation,Family",Balto 2: Wolf Quest,G,2001.0,-1,5,False,0,0,0,0,False,False,False,False,False,False,United States,Movie,2018-04-01,,
+Steve Loter,5.2,8281,video,75,"Adventure,Animation,Family",Edgar Rice Burroughs' Tarzan and Jane,TV-Y7-FV,2017.0,-1,2,False,3,7,0,1,True,False,False,False,False,True,,,,4903.0,
+,8.3,1182,tvSeries,,"Action,Adventure,Animation",Pokemon XY,TV-Y7-FV,2015.0,56,1,True,3,7,0,1,True,False,False,False,False,True,,,,5012.0,3.0
+Michael Hegner,8.1,1262,tvEpisode,44,"Action,Adventure,Animation",LEGO Ninjago: Masters of Spinjitzu: Way of the Ninja,TV-Y7-FV,2011.0,-1,1,False,3,7,0,1,True,False,False,False,False,True,,,,3630.0,
+Philip John,7.8,27749,tvSeries,60,"Comedy,Drama,Fantasy",Being Human (U.S.),TV-14,2014.0,58,1,True,6,14,1,1,True,False,False,False,False,True,,,,3366.0,5.0
+Iain B. MacDonald,8.5,330919,tvSeries,60,"Comedy,Drama",Shameless (U.S.),TV-MA,2016.0,97,6,True,7,17,0,1,False,False,False,False,False,False,,,,6423.0,10.0
+Darragh O'Connell,7.6,2051,tvSeries,11,"Adventure,Animation,Comedy",Octonauts,TV-Y,2015.0,-1,5,False,1,2,0,1,False,False,False,False,False,False,"United States, Ireland, United Kingdom, India",TV Show,2020-12-01,9577.0,11.0
+Hiroshi Kôjina,9.0,190419,tvSeries,24,"Action,Adventure,Animation",Hunter X Hunter (2011),NR,2013.0,57,1,True,8,17,0,0,False,False,False,False,False,False,,,,6986.0,3.0
+Anna Rodzinski,6.5,491,movie,60,Documentary,Inside Russia's Toughest Prison,TV-14,2011.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,,,,100.0,
+Salim Akil,7.6,4565,tvSeries,60,"Drama,Romance,Thriller",Being Mary Jane: The Series,TV-14,2016.0,-1,2,False,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2017-07-01,4027.0,6.0
+Todd Resnick,7.7,3818,tvSeries,3,"Animation,Comedy,Family",Barbie Life in the Dreamhouse,TV-G,2012.0,85,2,True,0,0,0,1,False,False,False,False,False,False,"United States, Canada",TV Show,2017-07-01,3762.0,3.0
+John Moore,5.5,17575,movie,95,"Crime,Drama,Mystery",I.T,NR,2016.0,-1,1,False,8,17,0,0,False,False,False,False,False,False,,,,3521.0,
+Tonie Marshall,5.4,2498,movie,88,"Comedy,Romance","Sex, Love and Therapy",NR,2014.0,-1,1,False,8,17,0,0,False,False,False,False,False,False,,,,124.0,
+Greg Richardson,6.3,1817,tvMiniSeries,22,"Action,Adventure,Animation",LEGO: Marvel Super Heroes: Maximum Overload,TV-Y7-FV,2013.0,-1,1,False,3,7,0,1,True,False,False,False,False,True,United States,Movie,2017-01-06,538.0,0.0
+Greg Tiernan,,,video,46,"Animation,Family",Thomas & Friends: Thomas & the Runaway Kite,TV-Y,2010.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,,
+,6.5,761,video,84,"Action,Adventure,Animation",DreamWorks Spooky Stories: Volume 2,TV-PG,2011.0,-1,1,False,4,0,1,1,False,False,False,False,False,False,,TV Show,2020-04-24,440.0,
+Greg Miller,5.8,666,tvSeries,23,"Adventure,Animation,Comedy",The Mr. Peabody and Sherman Show,TV-Y7,2017.0,-1,1,False,2,7,0,1,False,False,False,False,False,False,United States,TV Show,2017-04-21,100.0,2.0
+,6.5,12,tvSeries,21,"Animation,Family",Disney Animation Collection: Vol. 4: The Tortoise and the Hare,TV-G,2009.0,-1,3,False,0,0,0,1,False,False,False,False,False,False,,,,,
+Vasco Vilarinho,5.8,80,tvSpecial,65,Comedy,Salvador Martinha - Tip of the Tongue,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,196.0,
+Tony Leondis,6.7,265,video,74,Animation,DreamWorks Kung Fu Panda Awesome Secrets,TV-PG,2008.0,-1,1,False,4,0,1,1,False,False,False,False,False,False,United States,TV Show,2019-07-01,,
+Joel Kazuo Knoernschild,8.1,33,tvEpisode,3,"Documentary,Short",American Crime Story: The People v. O.J. Simpson,TV-MA,2016.0,79,1,True,7,17,0,1,False,False,False,False,False,False,United States,TV Show,2019-03-06,8973.0,
+Keenen Ivory Wayans,5.9,191261,movie,109,"Comedy,Crime",White Chicks,PG-13,2004.0,82,1,True,5,13,1,0,False,True,False,True,True,True,,,,,
+Brad Bird,8.1,258226,movie,86,"Action,Adventure,Animation",The Iron Giant,PG,1999.0,83,6,True,4,0,1,0,False,True,False,False,False,True,,,,,
+Chris Renaud,6.5,234462,movie,86,"Adventure,Animation,Comedy",The Secret Life of Pets,PG,2016.0,-1,6,False,4,0,1,0,False,True,False,False,False,True,,,,1417.0,
+Clay Kaytis,6.3,116305,movie,97,"Action,Adventure,Animation",The Angry Birds Movie,PG,2016.0,92,4,True,4,0,1,0,False,True,False,False,False,True,,,,887.0,
+Jon Favreau,7.3,304746,movie,106,"Action,Adventure,Animation",The Jungle Book,PG,2016.0,97,4,True,4,0,1,0,True,False,True,False,False,True,,,,1133.0,
+Tibor Takács,5.3,1039,tvMovie,80,"Comedy,Family,Horror",Bunks,TV-PG,2013.0,-1,1,False,4,0,1,1,False,False,False,False,False,False,,,,8701.0,
+Charlie Haskell,6.5,2145,tvSeries,21,"Action,Adventure,Family",Power Rangers Dino Charge,TV-Y7,2015.0,-1,2,False,2,7,0,1,False,False,False,False,False,False,United States,TV Show,2015-12-02,6817.0,1.0
+Homeros Gilani,5.7,455,tvSeries,,"Action,Adventure,Animation",Kong: King of the Apes,TV-Y7-FV,2016.0,-1,3,False,3,7,0,1,True,False,False,False,False,True,,,,1967.0,2.0
+Jérémie Degruson,6.2,7967,movie,85,"Adventure,Animation,Comedy",Thunder and the House Of Magic,TV-G,2013.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,,,,239.0,
+Ge Shuiying,3.1,307,movie,83,"Adventure,Animation,Comedy",Agent F.O.X.,PG,2014.0,-1,2,False,4,0,1,0,False,False,False,False,False,False,,,,243.0,
+Vinton Heuck,7.5,2343,tvMovie,65,"Action,Animation,Family",Transformers Prime Beast Hunters: Predacons Rising,TV-Y7-FV,2013.0,-1,1,False,3,7,0,1,True,False,False,False,False,True,,,,1482.0,
+Denis Chernov,7.3,1175,tvSeries,7,"Adventure,Animation,Comedy",Oscar's Oasis,TV-G,2011.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,France,TV Show,2015-03-15,,1.0
+Robert Radler,6.5,3529,tvSeries,21,"Action,Adventure,Family",Power Rangers Zeo,TV-Y7-FV,1996.0,-1,1,False,3,7,0,1,True,False,False,False,False,True,"United States, France, Japan",TV Show,2016-01-01,,1.0
+Dan Riba,6.3,5340,tvSeries,30,"Action,Adventure,Animation",The Super Mario Bros. Super Show!,TV-Y7,1989.0,-1,1,False,2,7,0,1,False,False,False,False,False,False,"United States, Canada",TV Show,2016-05-22,,0.0
+Phil Nibbelink,6.0,17151,movie,72,"Adventure,Animation,Comedy",We're Back! A Dinosaur's Story,G,1993.0,-1,4,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Dave Filoni,6.0,80627,movie,98,"Action,Adventure,Animation",Star Wars: The Clone Wars,PG,2008.0,57,2,True,4,0,1,0,True,True,False,False,False,True,,,,,
+Mark Dindal,5.7,108575,movie,81,"Adventure,Animation,Comedy",Chicken Little,G,2005.0,92,4,True,0,0,0,0,False,False,False,False,False,False,United States,Movie,2016-03-16,,
+Raja Gosnell,5.4,139709,movie,86,"Adventure,Comedy,Family",Scooby-Doo,PG,2002.0,86,5,True,4,0,1,0,False,True,True,False,False,True,,,,,
+Henry Selick,7.9,410014,movie,76,"Adventure,Animation,Family",The Nightmare Before Christmas,PG,1993.0,84,2,True,4,0,1,0,False,False,True,False,False,True,,,,,
+Juuso Syrjä,7.6,13198,tvSeries,60,"Crime,Drama,Mystery",Bordertown,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,3246.0,4.0
+Andy Mikita,8.0,71735,tvSeries,45,"Drama,Mystery,Sci-Fi",Travelers,TV-MA,2016.0,86,1,True,7,17,0,1,False,False,False,False,False,False,,,,5291.0,2.0
+James Roday Rodriguez,6.8,9849,tvSeries,42,"Crime,Drama,Mystery",Rosewood,TV-14,2015.0,81,2,True,6,14,1,1,True,False,False,False,False,True,,,,6221.0,2.0
+Jim Mickle,7.6,8748,tvSeries,60,"Crime,Drama,Mystery",Hap and Leonard,TV-MA,2016.0,57,1,True,7,17,0,1,False,False,False,False,False,False,,,,1235.0,2.0
+Jonas Pate,7.1,14049,tvSeries,42,"Biography,Crime,Drama",Aquarius,TV-MA,2015.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,8358.0,1.0
+Stuart Evans,2.4,384,tvSeries,25,"Animation,Comedy,Family",Bob the Builder,TV-Y,2015.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,3806.0,3.0
+Jon Jones,7.3,6454,tvSeries,60,"Action,Drama,Thriller",American Odyssey,TV-14,2015.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2016-04-05,1743.0,0.0
+Kunihisa Sugishima,6.9,3284,tvSeries,30,"Action,Animation,Family",Beyblade: Metal Fusion,TV-Y7,2009.0,-1,1,False,2,7,0,1,False,False,False,False,False,False,Japan,TV Show,2017-12-15,,4.0
+Enrique Gato,5.9,9782,movie,92,"Adventure,Animation,Comedy",Tad: The Lost Explorer,TV-PG,2012.0,-1,1,False,4,0,1,1,False,False,False,False,False,False,,,,504.0,
+Paul King,7.3,155365,movie,95,"Adventure,Comedy,Family",Paddington,PG,2014.0,70,3,True,4,0,1,0,False,True,False,False,False,True,,,,3886.0,
+John Huston,6.6,53292,movie,127,"Comedy,Drama,Family",Annie,PG,1982.0,68,3,True,4,0,1,0,True,False,False,False,False,True,,,,,
+Robert Rodriguez,4.4,71005,movie,84,"Action,Adventure,Comedy",Spy Kids 3: Game Over,PG,2003.0,64,1,True,4,0,1,0,True,False,True,False,False,True,United States,Movie,2019-04-01,,
+Peter Lord,7.1,224250,movie,84,"Adventure,Animation,Comedy",Chicken Run,G,2000.0,80,1,True,0,0,0,0,False,False,False,False,False,False,,,,,
+Eric Darnell,6.5,170754,movie,83,"Adventure,Animation,Comedy",Antz,PG,1998.0,80,5,True,4,0,1,0,False,True,False,False,False,True,,,,,
+,6.6,60,tvSeries,60,"Animation,Family,Music",Little Baby Bum: Nursery Rhyme Friends,TV-Y,2016.0,-1,2,False,1,2,0,1,False,False,False,False,False,False,,,,184.0,3.0
+Evan Spiridellis,8.5,1188,tvSeries,24,"Adventure,Animation,Comedy",Ask the StoryBots,TV-Y,2016.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,3661.0,4.0
+James Bobin,6.2,133968,movie,113,"Adventure,Family,Fantasy",Alice Through the Looking Glass,PG,2016.0,96,4,True,4,0,1,0,False,True,True,False,False,True,,,,866.0,
+David Feiss,5.0,4637,movie,84,"Adventure,Animation,Comedy",Open Season: Scared Silly,PG,2015.0,72,3,True,4,0,1,0,False,True,False,False,False,True,"United States, Canada",Movie,2021-08-01,986.0,
+Alessandro Carloni,7.1,216005,movie,95,"Action,Adventure,Animation",Kung Fu Panda 3,PG,2016.0,92,2,True,4,0,1,0,False,True,False,False,False,True,,,,2205.0,
+Rob Letterman,6.3,101971,movie,103,"Adventure,Comedy,Family",Goosebumps,PG,2015.0,90,1,True,4,0,1,0,False,True,True,False,False,True,,,,2619.0,
+Genndy Tartakovsky,6.6,160773,movie,89,"Adventure,Animation,Comedy",Hotel Transylvania 2,PG,2015.0,93,4,True,4,0,1,0,False,True,True,False,False,True,,,,1479.0,
+Mark Osborne,7.6,575367,movie,92,"Action,Adventure,Animation",Kung Fu Panda,PG,2008.0,91,3,True,4,0,1,0,True,False,False,False,False,True,"United States, China",Movie,2021-07-01,,
+Steve Hickner,6.1,195737,movie,91,"Adventure,Animation,Comedy",Bee Movie,PG,2007.0,94,3,True,4,0,1,0,False,False,False,True,False,True,United States,Movie,2017-01-01,,
+Adam Shankman,5.6,106467,movie,95,"Action,Comedy,Drama",The Pacifier,PG,2005.0,91,1,True,4,0,1,0,True,True,False,False,False,True,,,,,
+Raja Gosnell,5.3,72344,movie,93,"Adventure,Comedy,Family",Scooby-Doo 2: Monsters Unleashed,PG,2004.0,82,1,True,4,0,1,0,False,True,True,False,False,True,,,,,
+Dean DeBlois,7.4,242337,movie,85,"Adventure,Animation,Comedy",Lilo & Stitch,PG,2002.0,95,3,True,4,0,1,0,False,False,False,False,False,False,,,,,
+Mark Dindal,7.4,247232,movie,78,"Adventure,Animation,Comedy",The Emperor's New Groove,G,2000.0,95,5,True,0,0,0,0,False,False,False,False,False,False,,,,,
+Chris Buck,7.3,267494,movie,88,"Adventure,Animation,Comedy",Tarzan,G,1999.0,95,5,True,0,0,0,0,False,False,False,False,False,False,United States,Movie,2018-06-23,,
+Les Mayfield,5.3,99821,movie,93,"Comedy,Family,Sci-Fi",Flubber,PG,1997.0,83,3,True,4,0,1,0,False,True,False,False,False,True,,,,,
+Penelope Spheeris,6.3,60960,movie,82,"Comedy,Family,Romance",The Little Rascals,PG,1994.0,86,3,True,4,0,1,0,False,True,False,False,False,True,,,,,
+Arthur Qwak,6.8,1264,tvSeries,25,"Action,Adventure,Animation",Skylanders Academy,TV-Y7,2016.0,-1,1,False,2,7,0,1,False,False,False,False,False,False,,,,1203.0,2.0
+Trent Carlson,7.8,1101,tvSeries,22,"Action,Adventure,Animation",The Deep,TV-Y7,2015.0,-1,1,False,2,7,0,1,False,False,False,False,False,False,,,,13214.0,
+Harry Chaskin,7.7,593,tvSeries,24,"Action,Animation,Comedy",Buddy Thunderstruck,TV-PG,2017.0,-1,1,False,4,0,1,1,False,False,False,False,False,False,United States,TV Show,2017-03-10,845.0,0.0
+Nicolas-D. Robitaille,5.3,277,tvSeries,22,"Action,Adventure,Animation",LEGO Bionicle: The Journey to One,TV-Y7-FV,2016.0,-1,1,False,3,7,0,1,True,False,False,False,False,True,United States,TV Show,2016-07-29,3079.0,0.0
+Robert Lee,4.3,1974,tvSeries,20,"Action,Adventure,Comedy",Ninja Turtles: The Next Mutation,TV-Y7-FV,1997.0,-1,2,False,3,7,0,1,True,False,False,False,False,True,"Canada, United States",TV Show,2016-01-01,,1.0
+Hugh Martin,5.5,1178,tvSeries,27,"Animation,Comedy,Family",Sid the Science Kid,TV-Y,2008.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,United States,TV Show,2020-03-31,,13.0
+Daniel Gordon,7.8,225,movie,90,"Biography,Documentary,History",The Fall,TV-MA,2016.0,61,2,True,7,17,0,1,False,False,False,False,False,False,,,,9098.0,
+Nelson McCormick,7.3,43936,tvSeries,43,"Drama,Mystery,Sci-Fi",Touch,TV-14,2012.0,68,1,True,6,14,1,1,True,False,False,False,False,True,,,,7947.0,1.0
+Anne Fletcher,6.5,133686,movie,104,"Crime,Drama,Music",Step Up,PG-13,2006.0,64,1,True,5,13,1,0,True,False,False,False,False,True,,,,,
+Dennis Dugan,5.6,58128,movie,85,"Comedy,Sport",The Benchwarmers,PG-13,2006.0,77,1,True,5,13,1,0,False,True,False,True,False,True,,,,,
+Donald Petrie,6.5,318492,movie,116,"Comedy,Romance",How to Lose a Guy in 10 Days,PG-13,2003.0,56,1,True,5,13,1,0,False,False,False,True,False,True,,,,,
+Randal Kleiser,7.2,324573,movie,110,"Comedy,Musical,Romance",Grease,PG,1978.0,86,2,True,4,0,1,0,False,False,False,False,False,False,United States,Movie,2019-11-01,,
+Gil Junger,7.4,445586,movie,97,"Comedy,Drama,Romance",10 Things I Hate About You,PG-13,1999.0,68,1,True,5,13,1,0,True,True,False,False,False,True,,,,,
+Frank Coraci,6.2,191259,movie,90,"Comedy,Sport",The Waterboy,PG-13,1998.0,82,2,True,5,13,1,0,False,True,False,True,False,True,United States,Movie,2017-03-08,,
+Giannis Galanoulis,,,tvSeries,,Game-Show,Slam,TV-MA,2017.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,Italy,Movie,2017-04-15,7426.0,1.0
+Caleb Vetter,5.6,2994,movie,94,"Comedy,Romance",The Matchbreaker,PG,2016.0,79,1,True,4,0,1,0,False,False,False,False,False,False,,,,1117.0,
+Benjamin Cox,4.4,891,movie,85,Comedy,Better Off Single,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,1680.0,
+Phill Lewis,8.1,19771,tvSeries,30,"Comedy,Drama",One Day at a Time,TV-PG,2017.0,-1,1,False,4,0,1,1,False,False,False,False,False,False,,,,2506.0,3.0
+Phil Alden Robinson,5.7,25332,movie,83,"Comedy,Drama",The Angriest Man in Brooklyn,R,2014.0,-1,1,False,7,17,0,0,False,False,False,False,False,False,,,,1019.0,
+Amy Heckerling,7.0,29717,tvSeries,42,"Comedy,Drama,Romance",The Carrie Diaries,TV-14,2013.0,-1,2,False,6,14,1,1,True,False,False,False,False,True,,,,3965.0,1.0
+Gary Fleder,7.5,15995,tvSeries,60,Drama,Life Unexpected,TV-PG,2010.0,55,1,True,4,0,1,1,False,False,False,False,False,False,,,,,1.0
+Andrew Fleming,5.9,22406,movie,99,"Comedy,Crime,Family",Nancy Drew,PG,2007.0,-1,1,False,4,0,1,0,False,False,False,False,False,False,,,,,
+Chris Stokes,5.3,442,movie,83,"Drama,Romance",Boy Bye,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,United States,Movie,2019-04-02,4891.0,
+Kemi Adetiba,5.9,717,movie,110,"Comedy,Romance",The Wedding Party,TV-14,2016.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,Nigeria,Movie,2017-04-15,7030.0,
+Leila Djansi,7.8,83,movie,96,Drama,Like Cotton Twines,NR,2016.0,-1,1,False,8,17,0,0,False,False,False,False,False,False,,,,249.0,
+Tim Kirkman,6.4,2180,movie,87,"Comedy,Drama,Romance",Lazy Eye,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,11799.0,
+Clement Virgo,7.5,6568,tvSeries,60,Drama,Greenleaf,TV-14,2016.0,62,3,True,6,14,1,1,True,False,False,False,False,True,,,,3956.0,4.0
+Rebecca Johnson,5.9,878,movie,93,"Crime,Drama,Romance",Honeytrap,NR,2014.0,-1,1,False,8,17,0,0,False,False,False,False,False,False,United Kingdom,Movie,2020-05-20,3119.0,
+Matt Kugelman,5.9,7335,movie,84,"Comedy,Drama",Hurricane Bianca,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,United States,Movie,2017-01-01,1442.0,
+Sydney Freeland,6.0,2172,movie,92,"Comedy,Crime,Drama",Deidra & Laney Rob a Train,TV-14,2017.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,United States,Movie,2017-03-17,343.0,
+Rob Meyer,5.9,2286,movie,84,"Comedy,Drama",Little Boxes,TV-14,2016.0,61,1,True,6,14,1,1,True,False,False,False,False,True,United States,Movie,2017-06-01,4992.0,
+Mira Nair,7.4,19914,movie,124,"Biography,Drama,Sport",Queen of Katwe,PG,2016.0,-1,1,False,4,0,1,0,False,False,False,True,False,True,,,,894.0,
+Kenny Ortega,5.3,71536,tvMovie,104,"Comedy,Drama,Family",High School Musical 2,TV-G,2007.0,58,2,True,0,0,0,1,False,False,False,False,False,False,,,,,
+Catherine Hardwicke,5.4,523691,movie,122,"Drama,Fantasy,Romance",Twilight,PG-13,2008.0,89,2,True,5,13,1,0,True,False,False,True,False,True,United States,Movie,2021-07-16,,
+Peter Chelsom,4.8,48658,movie,102,"Comedy,Drama,Family",Hannah Montana: The Movie,G,2009.0,56,2,True,0,0,0,0,False,False,False,False,False,False,,,,,
+David Pustansky,6.8,8,movie,47,Comedy,Last Man Standing,TV-PG,2015.0,97,1,True,4,0,1,1,False,False,False,False,False,False,,,,9004.0,
+Marya Cohn,6.1,4833,movie,86,Drama,The Girl in the Book,TV-MA,2015.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,3375.0,
+Jennifer Getzinger,7.0,12452,tvSeries,42,"Drama,Fantasy,Horror",The Returned,TV-14,2015.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,France,TV Show,2019-02-17,3555.0,0.0
+Hakan Inan,7.2,4927,tvSeries,90,"Drama,History,Romance",Kurt Seyit & Sura,TV-14,2014.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,Turkey,TV Show,2016-12-26,,0.0
+Benjamin Caron,8.6,279679,tvSeries,60,"Biography,Drama,History",The Crown,TV-MA,2016.0,84,1,True,7,17,0,1,False,False,False,False,False,False,,,,3555.0,7.0
+Jessie B. Evans,,,tvMovie,,Drama,Bloodline,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,3242.0,
+Babak Najafi,5.9,179896,movie,99,"Action,Thriller",London Has Fallen,R,2016.0,96,2,True,7,17,0,0,True,True,False,False,False,True,,,,1099.0,
+Brent Mccorkle,7.0,5102,movie,92,"Biography,Crime,Drama",Unconditional,PG-13,2012.0,-1,1,False,5,13,1,0,False,False,False,False,False,False,,,,7511.0,
+Rama Ghavidel,,,tvSeries,,Drama,Lost,TV-14,2010.0,98,1,True,6,14,1,1,True,False,False,False,False,True,,,,,0.0
+Maurice Joyce,8.6,1379,tvSeries,7,"Animation,Family",Puffin Rock,TV-Y,2016.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,"Ireland, United States, United Kingdom",TV Show,2021-07-06,5690.0,1.0
+Asaf Lavi Harel,8.4,29,movie,58,Documentary,Home,PG,2015.0,94,3,True,4,0,1,0,False,True,False,False,False,True,United States,Movie,2021-05-25,13822.0,
+Robert Lorenz,6.8,71880,movie,111,"Drama,Romance,Sport",Trouble with the Curve,PG-13,2012.0,63,1,True,5,13,1,0,True,False,False,False,False,True,,,,1694.0,
+Steven Soderbergh,6.1,152301,movie,110,"Comedy,Drama,Music",Magic Mike,R,2012.0,77,1,True,7,17,0,0,False,True,False,True,True,True,,,,935.0,
+Kjersti Steinsbø,5.7,731,movie,100,"Drama,Thriller",Revenge,TV-PG,2015.0,84,3,True,4,0,1,1,False,False,False,False,False,False,,,,7550.0,
+Kenny Ortega,5.7,104665,tvMovie,98,"Comedy,Drama,Family",High School Musical,TV-G,2006.0,64,1,True,0,0,0,1,False,False,False,False,False,False,,,,,
+Ted Demme,7.5,286747,movie,124,"Biography,Crime,Drama",Blow,R,2001.0,78,1,True,7,17,0,0,True,True,False,True,True,True,United States,Movie,2019-10-01,,
+Adam Shankman,5.4,92540,movie,103,"Comedy,Romance",The Wedding Planner,PG-13,2001.0,-1,1,False,5,13,1,0,False,True,False,True,False,True,,,,,
+Richard Correll,6.7,31145,tvSeries,30,"Comedy,Drama,Family",Fuller House,TV-G,2016.0,90,1,True,0,0,0,1,False,False,False,False,False,False,,,,961.0,4.0
+Corey Misquita,7.1,28,movie,70,Drama,Reign,TV-14,2015.0,79,2,True,6,14,1,1,True,False,False,False,False,True,,,,7659.0,
+Lasse Hallström,6.7,120815,movie,115,"Drama,Romance,Thriller",Safe Haven,PG-13,2013.0,62,1,True,5,13,1,0,True,False,False,True,False,True,United States,Movie,2021-03-04,1890.0,
+K Rajagopal,,,tvMovie,84,Drama,Heartland,TV-PG,2015.0,85,1,True,4,0,1,1,False,False,False,False,False,False,,,,12524.0,
+Melanie Mayron,4.1,27434,tvMovie,96,"Comedy,Drama",Mean Girls 2,PG-13,2011.0,-1,2,False,5,13,1,0,False,True,False,True,False,True,United States,Movie,2021-01-01,979.0,
+Michael Grossman,6.1,19199,tvMovie,90,"Comedy,Family,Music",StarStruck,TV-G,2010.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,,,,,
+Henry Selick,7.8,298338,movie,100,"Animation,Drama,Family",Coraline,PG,2009.0,95,4,True,4,0,1,0,False,True,True,True,False,True,United States,Movie,2017-03-16,,
+Travis Knight,7.7,146142,movie,101,"Action,Adventure,Animation",Kubo and the Two Strings,PG,2016.0,96,2,True,4,0,1,0,False,False,True,False,False,True,,,,1049.0,
+Kyle Balda,6.4,282604,movie,91,"Adventure,Animation,Comedy",Minions,PG,2015.0,96,2,True,4,0,1,0,False,True,False,False,False,True,,,,2545.0,
+Anja Pirling,,,movie,,Drama,The Little Prince,PG,2015.0,71,1,True,4,0,1,0,False,False,False,False,False,False,"France, Canada, Italy, United States, China",Movie,2020-11-06,3504.0,
+John T. Kretchmer,8.2,152918,tvSeries,40,"Comedy,Crime,Drama",White Collar,TV-PG,2014.0,93,3,True,4,0,1,1,False,False,False,False,False,False,,,,7439.0,5.0
+Ciaran Donnelly,8.1,86710,tvSeries,60,"Drama,History,Romance",The Tudors,TV-MA,2010.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,"Ireland, Canada, United States, United Kingdom",TV Show,2018-01-08,,3.0
+Craig Zisk,7.9,122388,tvSeries,30,"Comedy,Crime,Drama",Weeds,TV-MA,2012.0,85,1,True,7,17,0,1,False,False,False,False,False,False,United States,TV Show,2014-04-01,5713.0,7.0
+John T. Kretchmer,7.5,8942,tvSeries,60,"Drama,Romance,War",Army Wives,TV-14,2013.0,61,1,True,6,14,1,1,True,False,False,False,False,True,,,,2623.0,6.0
+Michael Grossman,7.5,22136,tvSeries,60,"Comedy,Drama",Drop Dead Diva,TV-PG,2014.0,-1,2,False,4,0,1,1,False,False,False,False,False,False,,,,5558.0,5.0
+Paul Feig,7.9,33002,tvSeries,30,"Comedy,Drama",Nurse Jackie,TV-MA,2015.0,82,2,True,7,17,0,1,False,False,False,False,False,False,United States,TV Show,2015-12-31,3101.0,6.0
+Bob Spiers,8.2,23180,tvSeries,45,Comedy,Absolutely Fabulous,TV-14,2012.0,59,1,True,6,14,1,1,True,False,False,False,False,True,,,,2701.0,20.0
+Charles Martin,8.2,100021,tvSeries,46,Drama,Skins,TV-MA,2013.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,9811.0,6.0
+Rik Reinholdtsen,6.4,2227,tvSeries,30,"Comedy,Talk-Show",Chelsea,TV-MA,2017.0,-1,2,False,7,17,0,1,False,False,False,False,False,False,United States,TV Show,2021-07-06,7342.0,1.0
+Allan Arkush,6.5,13295,tvSeries,42,"Crime,Drama",The Client List,TV-14,2013.0,92,5,True,6,14,1,1,True,False,False,False,False,True,,,,3322.0,2.0
+David Von Ancken,8.3,194733,tvSeries,30,"Comedy,Drama",Californication,TV-MA,2014.0,63,1,True,7,17,0,1,False,False,False,False,False,False,,,,6029.0,7.0
+,7.8,16,tvSeries,,Drama,The L Word,TV-MA,2009.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,"Canada, United States",TV Show,2018-03-20,,5.0
+Tom Marshall,7.7,11489,tvSeries,23,Comedy,Chewing Gum,TV-MA,2017.0,93,3,True,7,17,0,1,False,False,False,False,False,False,United Kingdom,TV Show,2017-04-04,7643.0,2.0
+Keith Truesdell,4.9,21546,tvSeries,43,"Comedy,Drama,Family",The Secret Life of the American Teenager,TV-14,2013.0,81,4,True,6,14,1,1,True,False,False,False,False,True,,,,4100.0,5.0
+Bradley Buecker,6.8,161108,tvSeries,45,"Comedy,Drama,Music",Glee,TV-PG,2015.0,92,4,True,4,0,1,1,False,False,False,False,False,False,United States,TV Show,2021-06-19,5787.0,6.0
+Dean Holland,8.6,313097,tvSeries,22,Comedy,Parks and Recreation,TV-14,2015.0,94,5,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2016-01-13,5600.0,6.0
+Mark Piznarski,7.5,213571,tvSeries,42,"Drama,Romance",Gossip Girl,TV-14,2012.0,96,5,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2013-10-08,5636.0,5.0
+Stuart Gillard,6.2,47427,tvSeries,60,"Comedy,Drama,Romance",90210,TV-14,2013.0,62,3,True,6,14,1,1,True,False,False,False,False,True,,,,6459.0,5.0
+Chris Grismer,7.7,380719,tvSeries,43,"Drama,Fantasy,Horror",The Vampire Diaries,TV-14,2017.0,91,6,True,6,14,1,1,True,False,False,False,False,True,,,,4908.0,8.0
+Michelle MacLaren,9.5,2583192,tvSeries,48,"Crime,Drama,Thriller",Breaking Bad,TV-MA,2013.0,97,3,True,7,17,0,1,False,False,False,False,False,False,United States,TV Show,2013-08-02,2128.0,5.0
+Pamela Fryman,8.3,778474,tvSeries,22,"Comedy,Drama,Romance",How I Met Your Mother,TV-PG,2014.0,94,5,True,4,0,1,1,False,False,False,False,False,False,,,,2390.0,9.0
+Hira Klatt,8.2,92,movie,51,Documentary,Beary Tales,TV-G,2013.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,United States,Movie,2017-03-01,,
+Ed Bianchi,8.3,133004,tvSeries,45,"Crime,Drama,Mystery",The Killing,TV-14,2014.0,73,2,True,6,14,1,1,True,False,False,False,False,True,,,,6175.0,3.0
+Greg Grainger,6.1,81,movie,53,Documentary,Precious Puppies,TV-G,2003.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,,,,,
+Allan Arkush,7.5,28692,tvSeries,60,"Drama,Fantasy,Horror",Witches of East End,TV-14,2014.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,,,,2480.0,1.0
+David Pinillos,8.0,7569,tvSeries,43,"Drama,Romance",Velvet,TV-14,2016.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,Spain,TV Show,2020-03-04,9752.0,3.0
+Jos Humphrey,6.2,720,tvSeries,,"Adventure,Animation,Comedy",Pound Puppies,TV-Y,2013.0,-1,2,False,1,2,0,1,False,False,False,False,False,False,,,,9981.0,3.0
+Larry Jacobs,7.8,12527,tvSeries,30,"Adventure,Animation,Comedy",The Magic School Bus,TV-Y,1997.0,81,5,True,1,2,0,1,False,False,False,False,False,False,"Canada, United States",TV Show,2021-05-19,,3.0
+Alex Almaguer,5.9,1062,tvSeries,23,"Adventure,Animation,Comedy",Dawn of the Croods,TV-Y7,2017.0,72,2,True,2,7,0,1,False,False,False,False,False,False,United States,TV Show,2017-07-07,1238.0,2.0
+Victor Gonzalez,6.7,8530,tvSeries,22,"Action,Comedy,Drama",Lab Rats,TV-Y7,2016.0,85,1,True,2,7,0,1,False,False,False,False,False,False,,,,7024.0,4.0
+Richard Correll,6.2,21759,tvSeries,30,"Comedy,Drama,Family",Jessie,TV-G,2015.0,88,2,True,0,0,0,1,False,False,False,False,False,False,,,,9139.0,4.0
+William Fruet,7.6,16765,tvSeries,22,"Adventure,Comedy,Drama",Goosebumps,TV-Y7,1998.0,88,2,True,2,7,0,1,False,False,False,False,False,False,Canada,TV Show,2014-11-19,,3.0
+Donna Brockopp,6.7,681,tvSeries,23,"Action,Adventure,Animation",Dinotrux,TV-Y7-FV,2017.0,-1,6,False,3,7,0,1,True,False,False,False,False,True,United States,TV Show,2017-08-18,7703.0,2.0
+Tim Hodge,4.2,410,tvSeries,,"Adventure,Animation,Comedy",VeggieTales in the House,TV-Y,2016.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,United States,TV Show,2016-09-23,4890.0,2.0
+Nathan Chew,6.6,1375,tvSeries,20,"Action,Adventure,Animation",Transformers: Rescue Bots,TV-Y7,2016.0,-1,2,False,2,7,0,1,False,False,False,False,False,False,"Canada, United States",TV Show,2018-09-19,11055.0,5.0
+David Hartman,8.1,10358,tvSeries,30,"Action,Adventure,Animation",Transformers Prime,TV-Y7-FV,2013.0,-1,2,False,3,7,0,1,True,False,False,False,False,True,United States,TV Show,2018-09-08,8507.0,3.0
+Susan Baer Collins,5.2,223,tvSeries,30,"Action,Adventure,Animation",Dino Squad,TV-Y7,2008.0,-1,2,False,2,7,0,1,False,False,False,False,False,False,,,,,1.0
+Stephen Gyllenhaal,8.3,28939,tvSeries,60,Drama,Rectify,TV-14,2016.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2017-03-04,6846.0,3.0
+Michael Jordan,8.8,8138,tvSeries,30,"Crime,Documentary",Forensic Files,TV-14,2011.0,88,1,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2016-09-01,8758.0,15.0
+Doug Aarniokoski,7.6,74810,tvSeries,42,"Comedy,Crime,Drama",Limitless,TV-14,2016.0,84,2,True,6,14,1,1,True,False,False,False,False,True,,,,4408.0,1.0
+Brad Turner,6.4,8061,tvSeries,48,"Action,Adventure,Crime",Transporter: The Series,TV-MA,2014.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,2438.0,2.0
+Susan Tully,7.3,14278,tvSeries,46,"Action,Crime,Drama",Crossing Lines,TV-14,2015.0,66,1,True,6,14,1,1,True,False,False,False,False,True,,,,4486.0,2.0
+Andy Wilson,8.1,24160,tvSeries,59,"Crime,Drama,Mystery",Ripper Street,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,5250.0,4.0
+Marcos Siega,7.4,95960,tvSeries,43,"Crime,Drama,Horror",The Following,TV-14,2015.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,,,,8993.0,2.0
+Guy Ferland,7.2,16913,tvSeries,43,"Crime,Drama,Thriller",Breakout Kings,TV-14,2012.0,88,1,True,6,14,1,1,True,False,False,False,False,True,,,,3070.0,1.0
+Chris Fisher,8.5,204634,tvSeries,43,"Action,Crime,Drama",Person of Interest,TV-14,2016.0,93,2,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2016-09-22,5060.0,5.0
+Stephen Surjik,8.0,82649,tvSeries,45,"Action,Crime,Drama",Burn Notice,TV-14,2013.0,85,1,True,6,14,1,1,True,False,False,False,False,True,,,,4016.0,6.0
+Marc Roskin,7.9,56903,tvSeries,42,"Crime,Mystery,Thriller",Leverage,TV-PG,2012.0,86,1,True,4,0,1,1,False,False,False,False,False,False,,,,7122.0,4.0
+John Dahl,8.6,924412,tvSeries,60,"Crime,Drama,Mystery",Dexter,TV-MA,2013.0,95,1,True,7,17,0,1,False,False,False,False,False,False,United States,TV Show,2018-01-01,4318.0,7.0
+James Dunnison,6.9,20207,tvSeries,44,"Drama,Fantasy,Horror",Bitten,TV-MA,2016.0,56,1,True,7,17,0,1,False,False,False,False,False,False,Canada,TV Show,2016-05-26,9149.0,2.0
+Robert Vince,4.3,787,movie,92,"Family,Sport",Russell Madness,PG,2015.0,-1,1,False,4,0,1,0,False,True,False,False,False,True,United States,Movie,2015-05-10,571.0,
+Charles Martin Smith,6.8,26788,movie,113,"Drama,Family",Dolphin Tale,PG,2011.0,-1,1,False,4,0,1,0,False,False,False,False,False,False,,,,1971.0,
+Daniel Chuba,6.5,687,movie,86,"Adventure,Animation,Family",The Boxcar Children,G,2014.0,-1,3,False,0,0,0,0,False,False,False,False,False,False,,,,6246.0,
+Leo Lee,4.5,163,movie,80,"Adventure,Animation,Comedy",Axel: The Biggest Little Hero,PG,2013.0,-1,3,False,4,0,1,0,True,True,True,False,False,True,,,,262.0,
+Stéphane Berla,6.9,8125,movie,94,"Adventure,Animation,Drama",Jack and the Cuckoo-Clock Heart,PG,2013.0,-1,2,False,4,0,1,0,False,True,True,True,False,True,"France, Belgium",Movie,2017-02-08,684.0,
+Stéphane Aubier,7.8,24146,movie,80,"Adventure,Animation,Comedy",Ernest & Celestine,PG,2012.0,-1,3,False,4,0,1,0,False,False,True,False,False,True,,,,792.0,
+Max Lang,7.5,8486,tvMovie,27,"Animation,Family,Fantasy",The Gruffalo,TV-Y,2009.0,-1,3,False,1,2,0,1,False,False,False,False,False,False,,,,,
+Bibo Bergeron,6.7,24141,movie,90,"Adventure,Animation,Comedy",A Monster in Paris,PG,2011.0,-1,2,False,4,0,1,0,True,True,False,False,False,True,,,,1097.0,
+Iwao Takamoto,5.6,6121,movie,82,"Animation,Comedy,Family",Jetsons: The Movie,G,1990.0,-1,3,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Jules Bass,7.3,32886,movie,92,"Adventure,Animation,Drama",The Last Unicorn,G,1982.0,-1,3,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Phil Nibbelink,6.5,30102,movie,75,"Adventure,Animation,Comedy",An American Tail: Fievel Goes West,G,1991.0,-1,5,False,0,0,0,0,False,False,False,False,False,False,United States,Movie,2018-04-01,,
+Simon Wells,7.1,51650,movie,78,"Adventure,Animation,Drama",Balto,G,1995.0,64,5,True,0,0,0,0,False,False,False,False,False,False,United States,Movie,2018-04-01,,
+Don Bluth,6.9,61366,movie,80,"Adventure,Animation,Comedy",An American Tail,G,1986.0,67,4,True,0,0,0,0,False,False,False,False,False,False,United States,Movie,2018-04-01,,
+James Algar,7.7,110781,movie,124,"Animation,Family,Fantasy",Fantasia,G,1940.0,61,3,True,0,0,0,0,False,False,False,False,False,False,,,,,
+Bibo Bergeron,6.9,118450,movie,89,"Adventure,Animation,Comedy",The Road to El Dorado,PG,2000.0,91,4,True,4,0,1,0,False,True,False,False,False,True,,,,,
+John Roberts,6.5,17373,movie,91,"Adventure,Comedy,Drama",Paulie,PG,1998.0,-1,3,False,4,0,1,0,False,False,False,False,False,False,,,,,
+Brenda Chapman,7.2,160766,movie,99,"Adventure,Animation,Drama",The Prince of Egypt,PG,1998.0,81,2,True,4,0,1,0,True,False,False,False,False,True,,,,,
+George Miller,5.9,37421,movie,97,"Adventure,Comedy,Drama",Babe: Pig in the City,G,1998.0,-1,4,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Steven Spielberg,6.3,99007,movie,117,"Adventure,Family,Fantasy",The BFG,PG,2016.0,97,2,True,4,0,1,0,False,True,True,False,False,True,"United States, India, United Kingdom",Movie,2021-03-15,951.0,
+Peggy Holmes,7.0,16168,movie,75,"Animation,Family,Fantasy",Secret of the Wings,G,2012.0,65,1,True,0,0,0,0,False,False,False,False,False,False,,,,1650.0,
+Scott Heming,7.2,4736,tvSeries,30,"Adventure,Animation,Comedy",Curious George,G,2006.0,55,1,True,0,0,0,0,False,False,False,False,False,False,,,,,16.0
+Don Bluth,7.2,146278,movie,94,"Adventure,Animation,Drama",Anastasia,G,1997.0,93,6,True,0,0,0,0,False,False,False,False,False,False,,,,,
+Duwayne Dunham,7.0,55227,movie,84,"Adventure,Comedy,Drama",Homeward Bound: The Incredible Journey,G,1993.0,96,2,True,0,0,0,0,False,False,False,False,False,False,,,,,
+Jon Turteltaub,7.0,122993,movie,98,"Adventure,Comedy,Family",Cool Runnings,PG,1993.0,81,5,True,4,0,1,0,False,False,False,False,False,False,,,,,
+Bret Nelson,5.5,427,tvSeries,11,"Animation,Family",Word Party,TV-Y,2016.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,10556.0,5.0
+Sergio Manfio,6.0,94,movie,80,"Adventure,Animation,Family",Pet Pals in Windland,TV-G,2014.0,-1,2,False,0,0,0,1,False,False,False,False,False,False,,,,100.0,
+Geoff Anderson,4.5,625,movie,82,"Comedy,Family",Step Dogs,TV-PG,2013.0,-1,1,False,4,0,1,1,False,False,False,False,False,False,,,,4356.0,
+Viktor Lakisov,4.3,762,movie,81,"Adventure,Animation,Comedy",Quackerz,PG,2016.0,-1,3,False,4,0,1,0,False,True,False,True,False,True,,,,804.0,
+Bill Kroyer,6.6,37093,movie,76,"Adventure,Animation,Family",FernGully: The Last Rainforest,G,1992.0,70,2,True,0,0,0,0,False,False,False,False,False,False,,,,,
+Joe Johnston,6.4,176424,movie,93,"Adventure,Comedy,Family","Honey, I Shrunk the Kids",PG,1989.0,80,1,True,4,0,1,0,False,False,False,False,False,False,,,,,
+Sam Weisman,6.1,45654,movie,106,"Comedy,Drama,Family",D2: The Mighty Ducks,PG,1994.0,70,1,True,4,0,1,0,False,True,False,False,False,True,,,,,
+Steven Brill,6.6,33075,movie,97,"Comedy,Drama,Family",Heavyweights,PG,1995.0,74,1,True,4,0,1,0,False,True,False,False,False,True,,,,,
+Rupert Wainwright,5.3,23803,movie,93,"Comedy,Crime,Family",Blank Check,PG,1994.0,93,1,True,4,0,1,0,False,False,False,False,False,False,,,,,
+Patrick Read Johnson,6.2,60298,movie,99,"Adventure,Comedy,Crime",Baby's Day Out,PG,1994.0,71,1,True,4,0,1,0,False,True,False,False,False,True,,,,,
+Stanley Tong,4.1,16916,movie,87,"Adventure,Comedy,Family",Mr. Magoo,PG,1997.0,-1,1,False,4,0,1,0,True,True,False,False,False,True,,,,,
+Christian De Vita,5.5,1956,movie,90,"Adventure,Animation,Comedy",Yellowbird,PG,2014.0,-1,1,False,4,0,1,0,False,False,False,False,False,False,"France, Belgium",Movie,2015-08-05,2722.0,
+Doug Dearth,5.8,1266,movie,102,"Drama,Family,Sport",Underdogs,PG,2013.0,-1,1,False,4,0,1,0,False,False,False,False,False,False,"Argentina, Spain",Movie,2020-06-15,7469.0,
+Tim Burton,7.4,326800,movie,77,"Animation,Comedy,Drama",Corpse Bride,PG,2005.0,91,1,True,4,0,1,0,False,True,True,False,False,True,,,,,
+Frank Nissen,6.4,9295,movie,68,"Adventure,Animation,Comedy",Pooh's Heffalump Movie,G,2005.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Gary Trousdale,6.9,146859,movie,95,"Action,Adventure,Animation",Atlantis: The Lost Empire,PG,2001.0,96,1,True,4,0,1,0,True,False,False,False,False,True,,,,,
+Lawrence Guterman,5.2,65463,movie,87,"Action,Adventure,Comedy",Cats & Dogs,PG,2001.0,-1,2,False,4,0,1,0,False,False,False,False,False,False,,,,,
+William Dear,6.1,40551,movie,110,"Comedy,Family,Fantasy",Harry and the Hendersons,PG,1987.0,58,2,True,4,0,1,0,False,False,False,False,False,False,,,,,
+José Luis Ucha,7.2,17,tvSeries,23,Animation,Zoobabu,TV-Y,2010.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,,12.0
+Paolo Conti,4.8,247,movie,80,"Adventure,Animation,Family",Worms,PG,2013.0,-1,1,False,4,0,1,0,False,False,False,False,False,False,,,,12214.0,
+Ondrej Zatecka,,,tvSeries,15,Family,My Animal Friends,TV-Y,2013.0,-1,2,False,1,2,0,1,False,False,False,False,False,False,,,,8136.0,
+Chuck Powers,4.1,791,movie,88,"Adventure,Animation,Comedy",Ribbit,PG,2014.0,-1,2,False,4,0,1,0,False,False,True,False,False,True,,,,4139.0,
+Bob Doucette,6.6,436,tvSeries,30,"Animation,Comedy,Family",Clifford's Puppy Days,TV-Y,2003.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,,3.0
+Jeff Gordon,5.5,236,tvSeries,30,"Animation,Family",Care Bears: Welcome to Care-a-Lot,TV-Y,2012.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,United States,TV Show,2019-08-02,729.0,4.0
+William Gordon,6.3,53,tvSeries,30,Animation,Monster Math Squad,TV-G,2012.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,Canada,TV Show,2020-05-15,239.0,
+Nikkhil Advani,5.6,2201,movie,96,"Adventure,Animation,Comedy",Delhi Safari,PG,2012.0,-1,1,False,4,0,1,0,True,True,False,True,False,True,,,,1598.0,
+Elliot M. Bour,5.6,479,movie,83,"Animation,Family",The Little Engine That Could,G,2011.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,7674.0,
+Frank Gladstone,3.9,826,movie,77,"Adventure,Animation,Family",The Hero of Color City,G,2014.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,685.0,
+Jim Fall,5.6,44675,movie,94,"Adventure,Comedy,Family",The Lizzie McGuire Movie,PG,2003.0,-1,1,False,4,0,1,0,False,False,False,False,False,False,,,,,
+Xu Kerr,5.9,96,movie,71,Animation,Hatched,TV-Y7,2013.0,-1,2,False,2,7,0,1,False,False,False,False,False,False,,,,6241.0,
+Mike Elliott,5.4,918,movie,94,"Comedy,Romance",November Rule,TV-14,2015.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,,,,1710.0,
+Mark Camacho,5.5,200,tvSeries,25,"Action,Adventure,Animation",Gon,TV-G,2013.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,,,,12140.0,1.0
+Stuart Gillard,7.2,5538,tvSeries,43,"Comedy,Drama,Romance",No Tomorrow,TV-14,2016.0,-1,3,False,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2017-09-05,4899.0,1.0
+Cavi Borges,6.4,1579,movie,70,Documentary,City of God: 10 Years Later,TV-MA,2013.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,Brazil,Movie,2021-08-05,100.0,
+Gary Hardwick,6.3,5344,movie,106,"Comedy,Drama,Romance",The Brothers,R,2001.0,-1,1,False,7,17,0,0,True,True,False,True,False,True,,,,,
+Sarah Rotella,5.6,3257,movie,90,"Comedy,Drama",Almost Adults,NR,2016.0,-1,3,False,8,17,0,0,False,False,False,False,False,False,,,,1552.0,
+,8.6,3202,tvSeries,66,"Comedy,Documentary",Dave Chappelle,TV-MA,2017.0,94,3,True,7,17,0,1,False,False,False,False,False,False,United States,TV Show,2017-03-21,1572.0,0.0
+Eduard Cortés,8.6,11043,tvSeries,58,"Comedy,Drama,Romance",Merlí,TV-PG,2015.0,-1,2,False,4,0,1,1,False,False,False,False,False,False,Spain,TV Show,2016-12-01,2210.0,3.0
+Joe Swanberg,6.2,10495,movie,88,Comedy,Win It All,TV-MA,2017.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,United States,Movie,2017-04-07,1490.0,
+Jessica Yu,7.4,338038,tvSeries,60,"Drama,Mystery,Thriller",13 Reasons Why,TV-MA,2017.0,99,8,True,7,17,0,1,False,False,False,False,False,False,,,,1044.0,3.0
+Fernando Coimbra,6.3,30547,movie,113,"Action,Drama,War",Sand Castle,TV-MA,2017.0,89,2,True,7,17,0,1,False,False,False,False,False,False,United States,Movie,2017-04-21,1620.0,
+Steven Brill,5.3,20430,movie,130,"Comedy,Drama,Music",Sandy Wexler,TV-14,2017.0,92,4,True,6,14,1,1,True,False,False,False,False,True,United States,Movie,2017-04-14,431.0,
+Zal Batmanglij,7.8,126370,tvSeries,60,"Drama,Fantasy,Mystery",The OA,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,701.0,3.0
+Joe Swanberg,6.9,16121,tvSeries,30,"Comedy,Drama",Easy,TV-MA,2016.0,-1,2,False,7,17,0,1,False,False,False,False,False,False,,,,11714.0,3.0
+Jason Winer,8.0,18978,tvSeries,22,Comedy,Life in Pieces,TV-14,2015.0,68,4,True,6,14,1,1,True,False,False,False,False,True,,,,2351.0,4.0
+Charlie McDowell,6.2,40293,movie,102,"Drama,Romance,Sci-Fi",The Discovery,TV-MA,2017.0,-1,2,False,7,17,0,1,False,False,False,False,False,False,United States,Movie,2017-03-31,5054.0,
+James Griffiths,6.3,1702,tvSeries,,Comedy,Cooper Barrett's Guide to Surviving Life,TV-14,2016.0,-1,3,False,6,14,1,1,True,False,False,False,False,True,,,,801.0,0.0
+Leslie Small,6.0,10263,movie,96,"Comedy,Documentary",Kevin Hart: What Now?,R,2016.0,97,1,True,7,17,0,0,False,True,False,True,False,True,United States,Movie,2017-04-11,394.0,
+Victor Levin,7.1,22309,movie,95,"Comedy,Drama,Romance",5 to 7,R,2014.0,-1,2,False,7,17,0,0,False,False,False,True,False,True,United States,Movie,2017-03-16,3745.0,
+Pitipol Ybarra,7.0,3671,tvSeries,40,"Crime,Drama,Mystery",Ingobernable,TV-MA,2017.0,96,2,True,7,17,0,1,False,False,False,False,False,False,,,,774.0,1.0
+Byron Howard,8.0,627237,movie,108,"Action,Adventure,Animation",Zootopia,PG,2016.0,97,5,True,4,0,1,0,False,True,False,False,False,True,,,,1994.0,
+Chinguun Balkhjav,,,movie,87,Drama,Love,TV-MA,2017.0,-1,3,False,7,17,0,1,False,False,False,False,False,False,,,,12881.0,
+Tyson Caron,4.9,330,movie,93,"Drama,Romance",Lovesick,TV-MA,2016.0,-1,2,False,7,17,0,1,False,False,False,False,False,False,,,,3358.0,
+Deon Taylor,4.8,38535,movie,94,"Comedy,Horror",Meet the Blacks,R,2016.0,79,1,True,7,17,0,0,True,True,False,True,True,True,,,,882.0,
+Christian Ditter,6.9,20696,tvSeries,26,Comedy,Girlboss,TV-MA,2017.0,94,7,True,7,17,0,1,False,False,False,False,False,False,United States,TV Show,2017-04-21,815.0,0.0
+Andrew Stanton,7.2,331858,movie,97,"Adventure,Animation,Comedy",Finding Dory,PG,2016.0,98,5,True,4,0,1,0,False,False,False,False,False,False,,,,761.0,
+David Lowery,6.7,64226,movie,102,"Action,Adventure,Comedy",Pete's Dragon,PG,2016.0,93,2,True,4,0,1,0,False,True,True,False,False,True,,,,1310.0,
+Wally Pfister,7.2,13080,tvSeries,30,"Comedy,Drama,Romance",Flaked,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,1011.0,1.0
+Aziz Ansari,8.2,78625,tvSeries,30,"Comedy,Drama",Master of None,TV-MA,2015.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,635.0,6.0
+,,,movie,,,Pandora,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,South Korea,Movie,2017-03-17,7581.0,
+Morgan Neville,8.3,6214,tvSeries,45,Documentary,Abstract: The Art of Design,TV-14,2017.0,-1,2,False,6,14,1,1,True,False,False,False,False,True,,,,969.0,2.0
+Greg Tiernan,6.1,225892,movie,89,"Adventure,Animation,Comedy",Sausage Party,R,2016.0,91,2,True,7,17,0,0,True,True,False,True,True,True,,,,1031.0,
+Elizabeth Wood,5.7,12401,movie,88,"Crime,Drama",White Girl,UR,2016.0,-1,1,False,8,17,0,0,True,True,False,True,True,True,United States,Movie,2016-12-02,12539.0,
+Matt Duffer,8.6,1681503,tvSeries,60,"Drama,Fantasy,Horror",Stranger Things,TV-14,2016.0,90,1,True,6,14,1,1,True,False,False,False,False,True,,,,996.0,9.0
+Paul King,7.5,10869,tvSeries,29,Comedy,Come Fly With Me,TV-14,2010.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,,,,,1.0
+Rick Famuyiwa,7.2,91694,movie,103,"Adventure,Comedy,Crime",Dope,R,2015.0,79,1,True,7,17,0,0,True,True,False,True,True,True,,,,5206.0,
+Chris Stokes,4.4,836,movie,86,"Crime,Drama,Romance",Only for One Night,TV-MA,2016.0,78,2,True,7,17,0,1,False,False,False,False,False,False,,,,1644.0,
+Monique Gardenberg,6.4,2741,movie,96,"Comedy,Drama","Ó Pai, Ó: Look at This",TV-MA,2007.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,,
+Steven Brill,5.7,56706,movie,108,"Action,Adventure,Comedy",The Do-Over,TV-MA,2016.0,84,1,True,7,17,0,1,False,False,False,False,False,False,United States,Movie,2016-05-27,786.0,
+Tomas Portella,6.3,1788,movie,99,"Action,Crime",Operações Especiais,TV-MA,2015.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,Brazil,Movie,2017-02-25,1892.0,
+Bakur Bakuradze,5.8,152,movie,124,Drama,The Hunter,R,2011.0,-1,1,False,7,17,0,0,True,True,False,False,False,True,,,,8553.0,
+Jotagá Crema,7.2,30096,tvSeries,49,"Action,Drama,Sci-Fi",3%,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,2926.0,4.0
+Wes Anderson,7.2,220535,movie,119,"Action,Adventure,Comedy",The Life Aquatic with Steve Zissou,R,2004.0,-1,1,False,7,17,0,0,True,True,False,False,True,True,,,,,
+Graeme Lynch,7.2,187,tvSeries,60,Reality-TV,Cheer Squad,TV-PG,2016.0,61,4,True,4,0,1,1,False,False,False,False,False,False,United States,TV Show,2017-03-14,3816.0,0.0
+Shûsuke Kaneko,7.5,33240,movie,126,"Crime,Drama,Fantasy",Death Note,TV-14,2006.0,77,1,True,6,14,1,1,True,False,False,False,False,True,,,,,
+Paul McGuigan,7.7,338146,movie,110,"Crime,Drama,Thriller",Lucky Number Slevin,R,2006.0,-1,3,False,7,17,0,0,True,True,False,True,False,True,,,,,
+Marc Buckland,7.8,82838,tvSeries,30,"Comedy,Horror",Santa Clarita Diet,TV-MA,2017.0,82,4,True,7,17,0,1,False,False,False,False,False,False,,,,966.0,2.0
+Paul Gross,6.5,9921,movie,120,"Drama,War",Hyena Road,R,2015.0,-1,1,False,7,17,0,0,True,True,False,True,False,True,,,,1089.0,
+Fred Savage,6.5,3572,tvSeries,21,Comedy,Friends with Benefits,TV-14,2011.0,-1,2,False,6,14,1,1,True,False,False,False,False,True,,,,2663.0,0.0
+Michael Spiller,7.3,42497,tvSeries,22,Comedy,Don't Trust the B---- in Apartment 23,TV-14,2012.0,-1,3,False,6,14,1,1,True,False,False,False,False,True,,,,179.0,1.0
+Mark Maine,6.0,31,movie,88,"Comedy,Drama,Musical",Fearless,TV-14,2016.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,,,,6569.0,
+Kate Tracy,7.6,87,tvSeries,,"Crime,Drama,Mystery",Sherlock,TV-14,2016.0,95,3,True,6,14,1,1,True,False,False,False,False,True,,,,2920.0,
+Daniel Palladino,7.4,49827,tvMiniSeries,93,"Comedy,Drama",Gilmore Girls: A Year in the Life,TV-14,2016.0,77,1,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2016-11-25,719.0,0.0
+Derek Jeremiah Reid,7.7,11,tvMiniSeries,,"Comedy,Thriller",Luther,TV-14,2015.0,69,1,True,6,14,1,1,True,False,False,False,False,True,,,,2886.0,
+Manny Rodriguez,7.5,3138,tvSpecial,87,Comedy,Gabriel Iglesias: I'm Sorry for What I Said When I Was Hungry,TV-14,2016.0,84,1,True,6,14,1,1,True,False,False,False,False,True,,,,500.0,
+Michael D. Black,5.7,1185,tvMiniSeries,24,"Action,Adventure,Animation",LEGO Jurassic World: The Indominus Escape,TV-Y7,2016.0,-1,1,False,2,7,0,1,False,False,False,False,False,False,United States,Movie,2016-10-04,152.0,0.0
+Hugo Blick,7.9,12066,tvMiniSeries,58,"Drama,Thriller",The Honorable Woman,TV-MA,2014.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,1375.0,0.0
+Al Mackay,7.2,5720,tvMiniSeries,44,"Comedy,Horror,Sci-Fi",Crazyhead,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,United Kingdom,TV Show,2016-12-16,1031.0,0.0
+Ed Bianchi,8.2,24528,tvMiniSeries,52,"Drama,Music,Musical",The Get Down,TV-MA,2017.0,80,4,True,7,17,0,1,False,False,False,False,False,False,United States,TV Show,2017-04-07,1809.0,1.0
+Louis C.K.,7.6,11212,tvSpecial,74,Comedy,Louis C.K. 2017,TV-MA,2017.0,71,1,True,7,17,0,1,False,False,False,False,False,False,United States,Movie,2017-04-04,210.0,
+Jill Bauer,6.6,2508,tvMiniSeries,40,Documentary,Hot Girls Wanted: Turned On,TV-MA,2017.0,-1,3,False,7,17,0,1,False,False,False,False,False,False,United States,TV Show,2017-04-21,1515.0,0.0
+Amy Schumer,3.2,10900,tvSpecial,57,Comedy,Amy Schumer: The Leather Special,TV-MA,2017.0,-1,2,False,7,17,0,1,False,False,False,False,False,False,United States,Movie,2017-03-07,336.0,
+Tayo Odesanya,,,short,14,"Documentary,Short",The Night Shift,TV-14,2015.0,93,2,True,6,14,1,1,True,False,False,False,False,True,,,,4253.0,
+Marco Romano,4.5,28,short,1,"Horror,Short",Scream,TV-14,2016.0,-1,2,False,6,14,1,1,True,False,False,False,False,True,,,,3628.0,
+Shelby Eggers,,,short,,"Drama,Short",Skins,TV-MA,2017.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,Spain,Movie,2017-04-01,8896.0,
+Dorian Murphy,,,short,5,"Drama,Short",Once Upon a Time,TV-PG,2016.0,98,3,True,4,0,1,1,False,False,False,False,False,False,,,,7638.0,
+Alan Griffin,,,short,,"Documentary,Short",Supernatural,TV-14,2016.0,95,3,True,6,14,1,1,True,False,False,False,False,True,,,,10119.0,
+Matt Bettinelli-Olpin,8.0,203,short,,"Comedy,Short",Prison Break,TV-14,2008.0,98,7,True,6,14,1,1,True,False,False,False,False,True,,,,,
+Kalpna Singh-Chitnis,,,short,5,"Family,Short",Friends,TV-14,2003.0,98,5,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,,,
+Larry Latham,5.7,1576,video,78,"Adventure,Animation,Family",An American Tail: The Mystery of the Night Monster,G,1999.0,-1,4,False,0,0,0,0,False,False,False,False,False,False,United States,Movie,2018-04-01,,
+Michael Damian,5.9,1931,video,96,Family,Flicka 2,PG,2010.0,-1,1,False,4,0,1,0,False,False,False,False,False,False,,,,,
+Roger Allers,7.6,978,video,89,"Adventure,Animation,Comedy",Walt Disney Animation Studios Short Films Collection,TV-G,2015.0,84,3,True,0,0,0,1,False,False,False,False,False,False,United States,Movie,2015-10-25,599.0,
+Robert Vince,4.4,593,video,92,"Comedy,Family,Music",Pup Star,G,2016.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,Canada,Movie,2016-10-29,1207.0,
+Daniel DeSerranno,7.0,217,video,43,"Action,Adventure,Animation",Slugterra: Slug Fu Showdown,TV-Y7-FV,2015.0,-1,1,False,3,7,0,1,True,False,False,False,False,True,,,,2192.0,
+Davis Doi,5.7,1070,video,82,"Adventure,Animation,Comedy",The Land Before Time XIV: Journey of the Brave,G,2016.0,-1,4,False,0,0,0,0,False,False,False,False,False,False,,,,100.0,
+Rick Morales,6.4,1806,video,22,"Action,Adventure,Animation",Lego DC Comics: Batman Be-Leaguered,TV-Y7,2014.0,-1,2,False,2,7,0,1,False,False,False,False,False,False,United States,Movie,2019-02-01,100.0,
+Jim Kammerud,5.2,6826,video,69,"Adventure,Animation,Comedy",The Fox and the Hound 2,G,2006.0,-1,3,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Robert Vince,4.3,2147,video,81,Family,Super Buddies,G,2013.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,1137.0,
+Michael LaBash,6.2,21370,video,68,"Animation,Comedy,Drama",Lilo & Stitch 2: Stitch Has A Glitch,PG,2005.0,85,1,True,4,0,1,0,False,False,False,False,False,False,,,,,
+Lev L. Spiro,4.4,2797,video,89,"Adventure,Comedy,Family",Beverly Hills Chihuahua 3: Viva La Fiesta!,G,2012.0,-1,2,False,0,0,0,0,False,False,False,False,False,False,,,,449.0,
+Craig Shapiro,4.0,3104,video,85,"Comedy,Family",Dr. Dolittle: Tail to the Chief,PG,2008.0,-1,1,False,4,0,1,0,False,True,False,False,False,True,,,,,
+Rob Silvestri,6.4,413,video,62,"Adventure,Animation,Comedy",Thomas & Friends: King of the Railway,TV-G,2013.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,,,,192.0,
+Victor Cook,5.0,12688,video,70,"Action,Adventure,Animation",Atlantis: Milo's Return,G,2003.0,79,1,True,0,0,0,0,False,False,False,False,False,False,,,,,
+Saul Blinkoff,6.3,2988,video,65,"Adventure,Animation,Comedy",Winnie the Pooh: Springtime with Roo,G,2004.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Saul Blinkoff,5.8,17952,video,75,"Adventure,Animation,Comedy",Kronk's New Groove,G,2005.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Robert C. Ramirez,6.1,2027,video,74,"Adventure,Animation,Family",The Brave Little Toaster to the Rescue,G,1997.0,-1,4,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Ben Gluck,6.1,22683,video,74,"Adventure,Animation,Comedy",Brother Bear 2,G,2006.0,57,3,True,0,0,0,0,False,False,False,False,False,False,,,,,
+Robert C. Ramirez,5.5,1967,video,73,"Adventure,Animation,Family",The Brave Little Toaster Goes to Mars,G,1998.0,-1,4,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Theresa Cullen,6.4,6864,video,68,"Animation,Comedy,Family",Mickey's Twice Upon a Christmas,G,2004.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Andrew Goff,7.5,97,video,31,Animation,The Very Hungry Caterpillar and Other Stories,TV-Y,1993.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,,
+Phil Robinson,4.4,1880,video,75,"Adventure,Animation,Comedy",FernGully 2: The Magical Rescue,G,1998.0,-1,2,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Howy Parkins,6.7,2557,video,62,"Animation,Comedy,Family",Recess: Taking the Fifth Grade,G,2003.0,-1,2,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Bill Bannerman,4.5,3590,video,83,"Comedy,Drama,Family",Air Bud: World Pup,G,2000.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Alex Zamm,3.5,7760,video,89,"Action,Comedy,Crime",Inspector Gadget 2,G,2003.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Mike Southon,4.0,2361,video,87,"Comedy,Family,Sport",Air Bud: Spikes Back,G,2003.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Robert Vince,4.7,4759,video,80,"Adventure,Comedy,Family",Air Buddies,PG,2006.0,-1,1,False,4,0,1,0,False,True,False,False,False,True,,,,,
+Steve Loter,5.2,8281,video,75,"Adventure,Animation,Family",Tarzan & Jane,G,2002.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Karl Geurs,7.0,7312,video,76,"Adventure,Animation,Comedy",Pooh's Grand Adventure: The Search for Christopher Robin,G,1997.0,-1,3,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Mitch Schauer,5.1,1103,video,73,"Action,Adventure,Animation",Marvel Super Hero Adventures: Frost Fight!,PG,2015.0,-1,2,False,4,0,1,0,False,False,False,False,False,False,United States,Movie,2016-02-24,161.0,
+,,,video,37,"Adult,Short",Private Practice,TV-14,2012.0,88,1,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2019-12-22,6533.0,
+Nathaniel Avila,,,tvEpisode,,Comedy,New Girl,TV-14,2016.0,91,6,True,6,14,1,1,True,False,False,False,False,True,,,,11198.0,
+,,,tvEpisode,,News,Bates Motel,TV-14,2016.0,83,4,True,6,14,1,1,True,False,False,False,False,True,,,,5444.0,
+,8.0,15,tvEpisode,57,"Documentary,News",How to Get Away with Murder,TV-14,2016.0,95,5,True,6,14,1,1,True,False,False,False,False,True,,,,4650.0,
+,,,tvEpisode,,Horror,Bones,TV-14,2016.0,97,2,True,6,14,1,1,True,False,False,False,False,True,,,,12573.0,
+Michael Selditch,,,tvEpisode,,Drama,Scandal,TV-14,2016.0,92,4,True,6,14,1,1,True,False,False,False,False,True,,,,8204.0,
+,,,tvEpisode,,Adult,Chef's Table,TV-MA,2017.0,-1,2,False,7,17,0,1,False,False,False,False,False,False,,,,5787.0,
+Ron Sylvester,9.1,98,tvEpisode,,"Documentary,Talk-Show",Arrow,TV-14,2015.0,96,2,True,6,14,1,1,True,False,False,False,False,True,,,,9146.0,
+,,,tvEpisode,,"Animation,Comedy,Short",Black Mirror,TV-MA,2016.0,80,3,True,7,17,0,1,False,False,False,False,False,False,,,,1057.0,
+,,,tvEpisode,8,News,The Originals,TV-14,2016.0,74,3,True,6,14,1,1,True,False,False,False,False,True,,,,7571.0,
+,9.4,12,tvEpisode,,News,The 100,NR,2016.0,97,3,True,8,17,0,0,False,False,False,False,False,False,,,,9055.0,
+,,,tvEpisode,,News,Marvel's Luke Cage,TV-MA,2016.0,95,1,True,7,17,0,1,False,False,False,False,False,False,,,,1029.0,
+Nathaniel Avila,,,tvEpisode,,Comedy,Narcos,TV-MA,2016.0,94,2,True,7,17,0,1,False,False,False,False,False,False,,,,2391.0,
+,,,tvEpisode,,Talk-Show,The Flash,TV-PG,2016.0,98,2,True,4,0,1,1,False,False,False,False,False,False,,,,8172.0,
+Nathaniel Avila,,,tvEpisode,,Comedy,Haters Back Off,TV-14,2016.0,58,1,True,6,14,1,1,True,False,False,False,False,True,,,,722.0,
+Edward Ornelas,8.1,410,tvEpisode,41,"Action,Adventure,Comedy",The Walking Dead,TV-MA,2015.0,98,2,True,7,17,0,1,False,False,False,False,False,False,,,,3938.0,
+Sheila Rae,,,tvEpisode,22,Talk-Show,Pretty Little Liars,TV-14,2016.0,96,6,True,6,14,1,1,True,False,False,False,False,True,,,,3622.0,
+Debbie Miller,,,tvEpisode,42,Talk-Show,Unbreakable Kimmy Schmidt,TV-14,2016.0,-1,2,False,6,14,1,1,True,False,False,False,False,True,,,,1630.0,
+Debbie Miller,,,tvEpisode,42,Talk-Show,Hart of Dixie,TV-PG,2014.0,81,2,True,4,0,1,1,False,False,False,False,False,False,United States,TV Show,2015-12-15,7114.0,
+,8.8,111,tvEpisode,59,"Documentary,Family",Parenthood,TV-14,2014.0,79,4,True,6,14,1,1,True,False,False,False,False,True,,,,6152.0,
+Jared Bauer,8.2,27,tvEpisode,,Comedy,BoJack Horseman,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,2420.0,
+Todd Kauffman,8.7,7,tvEpisode,22,"Animation,Comedy,Family",Baby Daddy,TV-14,2016.0,80,3,True,6,14,1,1,True,False,False,False,False,True,,,,9841.0,
+David Freydt,,,tvEpisode,,Documentary,The Great Gilly Hopkins,PG,2016.0,69,1,True,4,0,1,0,False,True,False,False,False,True,,,,2466.0,
+Chris Lee Moore,,,tvEpisode,,Comedy,Brickleberry,TV-MA,2014.0,63,1,True,7,17,0,1,False,False,False,False,False,False,,,,6046.0,
+,,,tvEpisode,,Comedy,Star Wars: The Clone Wars,TV-PG,2014.0,93,1,True,4,0,1,1,False,False,False,False,False,False,,,,5039.0,
+William Butler,6.8,14,tvEpisode,,Family,Cars Toons: Mater's Tall Tales,TV-G,2010.0,74,5,True,0,0,0,1,False,False,False,False,False,False,,,,,
+Doug Walker,7.1,133,tvEpisode,11,Comedy,Teenage Mutant Ninja Turtles,PG,2007.0,-1,3,False,4,0,1,0,True,True,True,False,False,True,"Hong Kong, United States",Movie,2019-05-01,,
+Debbie Miller,,,tvEpisode,42,Talk-Show,The Carmichael Show,TV-14,2016.0,69,2,True,6,14,1,1,True,False,False,False,False,True,,,,2584.0,
+,,,tvEpisode,,"Animation,Comedy",Charmed,TV-PG,2005.0,90,1,True,4,0,1,1,False,False,False,False,False,False,,,,,
+,8.8,25,tvEpisode,42,"Crime,Mystery,Reality-TV",House of Cards,TV-MA,2016.0,91,3,True,7,17,0,1,False,False,False,False,False,False,,,,2432.0,
+,8.6,11,tvEpisode,,Talk-Show,The Blacklist,TV-14,2016.0,96,2,True,6,14,1,1,True,False,False,False,False,True,,,,6085.0,
+Debbie Miller,,,tvEpisode,42,Talk-Show,Skin Wars,TV-14,2016.0,69,1,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2016-10-01,3353.0,
+,,,tvEpisode,,"News,Talk-Show",Power Rangers Super Megaforce,TV-Y7,2014.0,-1,1,False,2,7,0,1,False,False,False,False,False,False,,TV Show,2016-01-01,4704.0,
+Max Song,6.8,20,tvEpisode,4,Comedy,Ratchet and Clank,PG,2016.0,74,1,True,4,0,1,0,False,True,False,False,False,True,"Hong Kong, Canada, United States",Movie,2021-07-09,1899.0,
+Brian Robbins,5.8,35988,movie,95,"Comedy,Family",Missione Hamburger,PG,1997.0,75,1,True,4,0,1,0,True,True,False,True,False,True,,,,,
+Tom Ellery,4.8,19074,video,73,"Adventure,Animation,Drama",Pocahontas II: Journey to a New World,TV-G,1998.0,64,2,True,0,0,0,1,False,False,False,False,False,False,,,,,
+Darrell Rooney,5.6,32751,video,79,"Adventure,Animation,Comedy",Mulan 2,G,2004.0,85,2,True,0,0,0,0,False,False,False,False,False,False,,,,,
+Rodrigo Blaas,8.4,21803,tvSeries,23,"Action,Adventure,Animation",Trollhunters,TV-Y7-FV,2016.0,83,3,True,3,7,0,1,True,False,False,False,False,True,,,,143.0,2.0
+Lars von Trier,6.9,138255,movie,117,Drama,Nymphomaniac: Volume 1,NR,2013.0,-1,1,False,8,17,0,0,False,False,False,False,False,False,"Denmark, Germany, Belgium, United Kingdom, France",Movie,2018-01-01,477.0,
+Iginio Straffi,5.6,158,tvSeries,13,"Adventure,Animation,Family",PopPixie,TV-G,2011.0,-1,2,False,0,0,0,1,False,False,False,False,False,False,,,,6844.0,0.0
+Vincent Kesteloot,5.6,2757,movie,92,"Adventure,Animation,Family",Sammy 2,TV-PG,2012.0,-1,3,False,4,0,1,1,False,False,False,False,False,False,,,,197.0,
+Marcos Luporini,6.3,66,short,30,"Animation,Family,Musical",Lottie Dottie Chicken,TV-Y,2009.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,,
+Stephen Surjik,7.8,238209,tvSeries,56,"Action,Crime,Drama",Marvel's Jessica Jones,TV-MA,2015.0,83,1,True,7,17,0,1,False,False,False,False,False,False,,,,713.0,4.0
+Pierre Greco,5.9,157,movie,80,"Animation,Family",Rooster Doodle-doo,TV-G,2014.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,,,,,
+Peggy Holmes,6.6,16244,video,78,"Adventure,Animation,Family",The Pirate Fairy,G,2014.0,57,3,True,0,0,0,0,False,False,False,False,False,False,United States,Movie,2014-06-15,1826.0,
+Eric Guaglione,6.3,1336,tvSeries,3,"Action,Adventure,Animation",Angry Birds,TV-G,2013.0,-1,2,False,0,0,0,1,False,False,False,False,False,False,,,,4341.0,5.0
+Stephen Surjik,6.4,148227,tvSeries,60,"Action,Adventure,Crime",Marvel's Iron Fist,TV-MA,2017.0,98,4,True,7,17,0,1,False,False,False,False,False,False,,,,696.0,1.0
+Deane Taylor,5.1,952,movie,93,"Adventure,Animation,Family",Blinky Bill: The Movie,PG,2015.0,-1,2,False,4,0,1,0,False,True,False,False,False,True,"Australia, United States",Movie,2017-02-08,1934.0,
+Leo Riley,5.4,2145,video,71,"Action,Adventure,Animation",Iron Man & Captain America: Heroes United,PG,2014.0,-1,1,False,4,0,1,0,True,True,False,False,False,True,United States,Movie,2014-10-12,215.0,
+Afonso Poyart,7.1,2189,movie,107,"Action,Biography,Drama",Stronger Than the World,NR,2016.0,-1,1,False,8,17,0,0,False,False,False,False,False,False,Brazil,Movie,2017-02-11,533.0,
+Aluizio Abranches,5.2,306,movie,91,"Comedy,Romance",Happily Married,TV-14,2015.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,,,,6081.0,
+José Eduardo Belmonte,5.7,557,movie,100,"Comedy,Drama,Romance",Back and Forth,NR,2016.0,-1,1,False,8,17,0,0,False,False,False,False,False,False,Brazil,Movie,2017-01-05,467.0,
+Marcel Barrena,7.5,7439,movie,108,"Biography,Comedy,Drama",100 Metros,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,1801.0,
+Dave Osborne,5.8,833,tvSeries,,"Action,Animation,Comedy",Nexo Knights,TV-Y7-FV,2015.0,-1,1,False,3,7,0,1,True,False,False,False,False,True,,,,3046.0,2.0
+Chris Stokes,4.9,412,movie,82,"Comedy,Romance",A Weekend with the Family,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,1485.0,
+Alexandre Reinecke,5.6,341,movie,88,Comedy,O Amor no Divã,TV-MA,2016.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,12882.0,
+Khaled Marei,5.5,1992,movie,90,"Comedy,Family",Back and Forth,NR,2016.0,-1,1,False,8,17,0,0,False,False,False,False,False,False,Brazil,Movie,2017-01-05,1644.0,
+Tad Stones,6.8,350,tvSeries,20,"Action,Adventure,Animation",Kulipari: An Army of Frogs,TV-Y7-FV,2016.0,-1,1,False,3,7,0,1,True,False,False,False,False,True,United States,TV Show,2016-09-02,456.0,8.0
+Mitch Schauer,5.4,1646,movie,75,"Action,Animation,Fantasy",Marvel's Hulk: Where Monsters Dwell,PG,2016.0,-1,2,False,4,0,1,0,True,True,True,False,False,True,United States,Movie,2017-01-04,418.0,
+Diego Pignataro,4.3,276,tvSpecial,87,"Comedy,Documentary",Felipe Neto: My Life Makes No Sense,TV-MA,2017.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,Brazil,Movie,2017-03-24,289.0,
+Charlie Haskell,6.5,2145,tvSeries,21,"Action,Adventure,Family",Power Rangers Dino Super Charge,TV-Y7,2016.0,-1,1,False,2,7,0,1,False,False,False,False,False,False,,TV Show,2016-10-15,8134.0,1.0
+Don Scardino,8.3,137599,tvSeries,22,Comedy,30 Rock,TV-14,2012.0,66,2,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2021-08-01,5955.0,7.0
+Matt Engstrom,7.1,2860,tvSeries,23,"Action,Adventure,Animation",All Hail King Julien,TV-Y7-FV,2016.0,71,3,True,3,7,0,1,True,False,False,False,False,True,,,,2970.0,3.0
+Tim Maltby,3.4,327,video,47,"Adventure,Animation,Comedy",Alpha and Omega: Dino Digs,TV-G,2016.0,-1,4,False,0,0,0,1,False,False,False,False,False,False,,,,463.0,
+John Ridley,7.7,10431,tvSeries,43,"Crime,Drama",American Crime,TV-14,2016.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,,,,3230.0,2.0
+Alexandra Muckle,,,tvEpisode,,Talk-Show,American Horror Story,TV-MA,2016.0,90,1,True,7,17,0,1,False,False,False,False,False,False,,,,3134.0,
+Douglas McCarthy,6.4,16160,video,79,"Animation,Comedy,Family",An Extremely Goofy Movie,G,1999.0,67,3,True,0,0,0,0,False,False,False,False,False,False,,,,,
+Alfred Gimeno,7.8,27566,tvSeries,21,"Adventure,Animation,Comedy",Animaniacs,TV-Y7,1997.0,72,3,True,2,7,0,1,False,False,False,False,False,False,,,,,5.0
+Michael Tuchner,5.7,1072,tvMovie,100,"Family,Fantasy",Back to the Secret Garden,G,2002.0,-1,4,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Vince Gilligan,9.0,821254,tvSeries,45,"Crime,Drama",Better Call Saul,TV-MA,2016.0,95,2,True,7,17,0,1,False,False,False,False,False,False,,,,1557.0,7.0
+,,,tvEpisode,,Talk-Show,Blue Bloods,TV-14,2016.0,95,1,True,6,14,1,1,True,False,False,False,False,True,,,,2978.0,
+Bob Koherr,5.5,5105,tvSeries,30,"Comedy,Drama,Family",Bunk'd,TV-G,2016.0,61,1,True,0,0,0,1,False,False,False,False,False,False,,,,4769.0,9.0
+Sarah Ball,5.9,1095,tvSeries,10,"Adventure,Animation,Comedy",Chuggington,TV-Y,2015.0,-1,5,False,1,2,0,1,False,False,False,False,False,False,,,,9153.0,13.0
+John Over,6.5,6304,tvSeries,30,"Animation,Comedy,Family",Clifford the Big Red Dog,TV-Y,2002.0,-1,2,False,1,2,0,1,False,False,False,False,False,False,,,,,3.0
+Alex Zakrividoroga,,,short,2,"Comedy,Short",Crazy Ex-Girlfriend,TV-14,2017.0,-1,3,False,6,14,1,1,True,False,False,False,False,True,,,,4509.0,
+Lee Jung-hyo,6.6,658,tvSeries,60,"Action,Crime,Thriller",Criminal Minds,TV-14,2016.0,98,5,True,6,14,1,1,True,False,False,False,False,True,,,,5402.0,0.0
+William Haylor,,,tvEpisode,,"Comedy,Drama,Sci-Fi",Death in Paradise,TV-14,2016.0,77,1,True,6,14,1,1,True,False,False,False,False,True,,,,5363.0,
+Katsuyoshi Yatabe,6.2,1335,tvSeries,30,"Action,Adventure,Animation",Dinosaur King,TV-Y7-FV,2008.0,-1,1,False,3,7,0,1,True,False,False,False,False,True,Japan,TV Show,2018-06-02,,2.0
+Alexander Buono,8.1,8613,tvSeries,23,Comedy,Documentary Now!,TV-14,2016.0,-1,2,False,6,14,1,1,True,False,False,False,False,True,,,,2409.0,
+T.J. Sullivan,8.2,10957,tvSeries,22,"Action,Adventure,Animation",Dragons: Race to the Edge,TV-Y7-FV,2017.0,88,3,True,3,7,0,1,True,False,False,False,False,True,,,,4523.0,3.0
+,7.3,815,tvSeries,30,"Action,Adventure,Animation",DreamWorks How to Train Your Dragon Legends,TV-PG,2011.0,-1,2,False,4,0,1,1,False,False,False,False,False,False,United States,TV Show,2020-01-20,,3.0
+,6.5,676,tvSeries,30,"Animation,Comedy,Family",DreamWorks Shrek's Swamp Stories,TV-PG,2008.0,56,1,True,4,0,1,1,False,False,False,False,False,False,United States,TV Show,2020-02-17,,0.0
+David Herman,7.8,1492,tvSeries,44,"Crime,Documentary","Drugs, Inc.",TV-14,2015.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2019-03-23,232.0,6.0
+Qwead,,,tvEpisode,,Game-Show,Family Guy,TV-MA,2015.0,98,2,True,7,17,0,1,False,False,False,False,False,False,,,,7461.0,
+James Algar,7.1,43827,movie,75,"Animation,Family,Fantasy",Fantasia 2000,G,2000.0,-1,3,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Jeffrey Reiner,8.7,78804,tvSeries,45,"Drama,Sport",Friday Night Lights,TV-PG,2010.0,81,1,True,4,0,1,1,False,False,False,False,False,False,,TV Show,2021-08-01,,5.0
+Daniel Bernstein,,,movie,73,Comedy,Fried,TV-MA,2015.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,,,,,
+Jamie Babbit,8.2,172607,tvSeries,45,"Comedy,Drama",Gilmore Girls,TV-14,2006.0,91,4,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2021-04-15,,7.0
+Robert Duncan McNeill,7.0,5077,tvSeries,60,"Comedy,Drama",Girlfriends' Guide to Divorce,TV-14,2015.0,63,1,True,6,14,1,1,True,False,False,False,False,True,,,,1408.0,4.0
+Chris Gilligan,6.2,480,tvSeries,24,"Adventure,Animation,Family",Goldie & Bear,TV-Y,2016.0,77,3,True,1,2,0,1,False,False,False,False,False,False,,,,7402.0,3.0
+Debbie Miller,,,tvEpisode,42,Talk-Show,Gotham,TV-14,2016.0,85,1,True,6,14,1,1,True,False,False,False,False,True,,,,7033.0,
+Rebecca Asher,8.2,61602,tvSeries,30,"Comedy,Drama",Grace and Frankie,TV-MA,2017.0,90,6,True,7,17,0,1,False,False,False,False,False,False,,,,2445.0,7.0
+Debbie Miller,8.6,21,tvEpisode,42,Talk-Show,Grey's Anatomy,TV-14,2016.0,98,6,True,6,14,1,1,True,False,False,False,False,True,,,,6363.0,
+Warren Coleman,7.1,471,movie,78,"Documentary,Family",Growing Up Wild,G,2016.0,80,4,True,0,0,0,0,False,False,False,False,False,False,United States,Movie,2017-02-19,,
+Jeffrey Walker,7.3,21284,tvSeries,23,"Adventure,Comedy,Drama",H2O: Just Add Water,TV-PG,2009.0,74,1,True,4,0,1,1,False,False,False,False,False,False,Australia,TV Show,2020-10-02,,4.0
+Juan José Campanella,8.4,38031,tvSeries,60,Drama,Halt and Catch Fire,TV-14,2016.0,-1,3,False,6,14,1,1,True,False,False,False,False,True,,,,3604.0,3.0
+Bryan Spicer,7.4,82641,tvSeries,42,"Action,Adventure,Comedy",Hawaii Five-0,TV-14,2016.0,96,1,True,6,14,1,1,True,True,False,True,False,True,,,,10375.0,10.0
+,6.3,742,tvSeries,23,"Adventure,Animation,Comedy",Home: Adventures with Tip & Oh,TV-Y7,2017.0,-1,2,False,2,7,0,1,False,False,False,False,False,False,,,,492.0,2.0
+Brian Katkin,8.6,21,tvEpisode,,Horror,It's Always Sunny in Philadelphia,TV-MA,2016.0,91,1,True,7,17,0,1,False,False,False,False,False,False,,,,4315.0,
+Melanie Mayron,7.8,64261,tvSeries,60,"Comedy,Drama",Jane The Virgin,TV-14,2016.0,91,2,True,6,14,1,1,True,False,False,False,False,True,,,,6641.0,5.0
+Butch Lukic,8.5,56832,tvSeries,22,"Action,Adventure,Animation",Justice League,TV-Y7-FV,2003.0,66,2,True,3,7,0,1,True,False,False,False,False,True,,,,,3.0
+Joaquim Dos Santos,8.7,25374,tvSeries,23,"Action,Adventure,Animation",Justice League Unlimited,TV-Y7-FV,2005.0,-1,2,False,3,7,0,1,True,False,False,False,False,True,,,,,2.0
+Chris Collier,,,short,15,"Horror,Short",Larva,TV-G,2015.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,Russia,TV Show,2021-07-06,186.0,
+Jean de Segonzac,8.1,143518,tvSeries,60,"Crime,Drama,Mystery",Law & Order: Special Victims Unit,TV-14,2015.0,97,2,True,6,14,1,1,True,False,False,False,False,True,,,,8556.0,
+Ron Myrick,8.2,36,video,36,"Animation,Short",LeapFrog: The Amazing Alphabet Amusement Park,TV-Y,2010.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,,
+Rich Johnson,7.8,12693,tvSeries,11,"Action,Adventure,Animation",LEGO Ninjago: Masters of Spinjitzu,TV-Y7-FV,2015.0,67,1,True,3,7,0,1,True,False,False,False,False,True,,,,9375.0,11.0
+Daniel Sackheim,8.0,134693,tvSeries,43,"Crime,Drama,Mystery",Lie to Me,TV-14,2010.0,89,3,True,6,14,1,1,True,False,False,False,False,True,,,,,2.0
+,,,tvEpisode,,"Comedy,Family",Little Einsteins,TV-Y,2007.0,70,4,True,1,2,0,1,False,False,False,False,False,False,,,,,
+J. Michael Muro,8.3,43497,tvSeries,60,"Action,Crime,Drama",Longmire,TV-14,2016.0,92,1,True,6,14,1,1,True,False,False,False,False,True,,,,3574.0,5.0
+Phil Abraham,8.7,288000,tvSeries,45,Drama,Mad Men,TV-14,2014.0,75,1,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2015-03-22,2728.0,8.0
+Eric Stoltz,7.8,29318,tvSeries,45,"Drama,Thriller",Madam Secretary,TV-14,2016.0,70,1,True,6,14,1,1,True,False,False,False,False,True,,,,7325.0,5.0
+Scott Brown,8.2,53,tvEpisode,,"Comedy,Talk-Show",Marvel's Agents of S.H.I.E.L.D.,TV-PG,2016.0,89,1,True,4,0,1,1,False,False,False,False,False,False,,,,3379.0,
+Roly Gutiérrez,7.2,4913,tvSeries,7,"Adventure,Animation,Comedy",Masha and the Bear,TV-Y,2013.0,81,4,True,1,2,0,1,False,False,False,False,False,False,,,,3553.0,
+Logan McPherson,6.6,1855,tvSeries,23,"Action,Adventure,Animation",Max Steel,TV-Y7-FV,2014.0,-1,1,False,3,7,0,1,True,False,False,False,False,True,,,,7283.0,2.0
+Gerhard Hahn,6.8,1321,tvSeries,20,"Adventure,Animation,Family",Mia and Me,TV-Y,2015.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,7234.0,11.0
+Chris Bores,3.8,23,tvEpisode,10,Comedy,Mighty Morphin Power Rangers,TV-Y7-FV,2010.0,73,2,True,3,7,0,1,True,False,False,False,False,True,"United States, Japan",TV Show,2021-03-20,,
+Matt D'Avella,6.6,17020,movie,78,Documentary,Minimalism: A Documentary About the Important Things,TV-PG,2016.0,-1,1,False,4,0,1,1,False,False,False,False,False,False,United States,Movie,2019-11-04,1645.0,
+John Hussey,7.1,200,tvSeries,33,Family,Mother Goose Club,TV-Y,2016.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,United States,TV Show,2021-08-16,8422.0,
+Hayato Date,8.4,164602,tvSeries,24,"Action,Adventure,Animation",Naruto,TV-PG,2008.0,88,1,True,4,0,1,1,False,False,False,False,False,False,,,,,5.0
+Gene Bernard,8.2,9,tvEpisode,42,"Comedy,Talk-Show",NCIS,TV-14,2016.0,97,2,True,6,14,1,1,True,False,False,False,False,True,,,,7572.0,
+Gregory Prange,7.8,93710,tvSeries,60,"Drama,Romance,Sport",One Tree Hill,TV-14,2011.0,90,2,True,6,14,1,1,True,False,False,False,False,True,,,,6611.0,9.0
+Alexandra Muckle,,,tvEpisode,,Talk-Show,Orange Is the New Black,TV-MA,2016.0,98,4,True,7,17,0,1,False,False,False,False,False,False,,,,1836.0,
+Moto Sakakibara,4.7,1121,tvSeries,30,"Action,Adventure,Animation",Pac-Man and the Ghostly Adventures,TV-Y7,2014.0,-1,1,False,2,7,0,1,False,False,False,False,False,False,"United States, Japan, Canada",TV Show,2017-06-20,1350.0,3.0
+Robert Hughes,8.1,66990,tvSeries,15,"Action,Adventure,Animation",Phineas and Ferb,TV-G,2012.0,89,2,True,0,0,0,1,False,False,False,False,False,False,,,,5706.0,
+David Cantolla,7.1,2810,tvSeries,7,"Adventure,Animation,Comedy",Pocoyo,TV-Y,2007.0,67,2,True,1,2,0,1,False,False,False,False,False,False,,,,,20.0
+Kunihiko Yuyama,7.6,54516,tvSeries,24,"Action,Adventure,Animation",Pokémon: Indigo League,TV-Y,2000.0,74,2,True,1,2,0,1,False,False,False,False,False,False,Japan,TV Show,2018-01-01,,26.0
+Jonathan Krisel,7.8,24765,tvSeries,22,Comedy,Portlandia,TV-14,2016.0,62,2,True,6,14,1,1,True,False,False,False,False,True,,,,5791.0,7.0
+David McWhirter,6.7,65760,tvSeries,42,"Crime,Drama,Mystery",Quantico,TV-14,2016.0,88,3,True,6,14,1,1,True,False,False,False,False,True,,,,3393.0,3.0
+Eyal Gordin,8.1,43276,tvSeries,22,"Comedy,Family",Raising Hope,TV-14,2013.0,73,2,True,6,14,1,1,True,False,False,False,False,True,,,,7600.0,4.0
+JunYoung Eom,5.9,250,tvSeries,11,"Adventure,Animation,Comedy",Robocar Poli,TV-Y,2012.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,4868.0,4.0
+Paul Fox,8.5,171675,tvSeries,22,Comedy,Schitt's Creek,TV-14,2016.0,74,3,True,6,14,1,1,True,False,False,False,False,True,,,,2727.0,5.0
+Lana Wachowski,8.2,170980,tvSeries,60,"Drama,Mystery,Sci-Fi",Sense8,TV-MA,2017.0,81,2,True,7,17,0,1,False,False,False,False,False,False,,,,2171.0,3.0
+Kirk R. Thatcher,4.7,183,movie,75,"Animation,Comedy,Family",Sid the Science Kid: The Movie,TV-Y,2012.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,577.0,
+Jamie Mitchell,8.5,18,tvSeries,24,Adventure,Sofia the First,TV-Y,2015.0,82,2,True,1,2,0,1,False,False,False,False,False,False,,,,9295.0,5.0
+Jonathan A. Rosenbaum,4.7,1356,tvSeries,23,"Comedy,Family",Some Assembly Required,TV-G,2015.0,-1,1,False,0,0,0,1,False,False,False,False,False,False,Canada,TV Show,2021-07-06,3791.0,2.0
+John Halfpenny,6.1,1478,tvSeries,30,"Action,Adventure,Animation",Super Why!,TV-Y,2015.0,68,3,True,1,2,0,1,False,False,False,False,False,False,,,,4584.0,17.0
+Steve Miner,7.7,27070,tvSeries,60,"Drama,Family,Romance",Switched at Birth,TV-14,2015.0,83,1,True,6,14,1,1,True,False,False,False,False,True,,,,7603.0,6.0
+Mark McConville,6.2,904,tvSeries,11,"Adventure,Animation,Comedy",Talking Tom and Friends,TV-G,2016.0,61,3,True,0,0,0,1,False,False,False,False,False,False,,,,100.0,7.0
+Dae-Won Lee,5.5,279,tvSeries,11,"Animation,Comedy,Family",Tayo the Little Bus,TV-Y,2014.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,,15.0
+David Trainer,8.1,198064,tvSeries,22,"Comedy,Drama,Romance",That '70s Show,TV-14,2005.0,89,1,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2017-11-01,,8.0
+Don Kim,5.2,162,tvSeries,22,"Animation,Family",The Adventures of Chuck & Friends,TV-Y,2011.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,,,,,2.0
+Luke Jurevicius,7.5,227,tvSeries,,"Animation,Fantasy,Sci-Fi",The Adventures of Figaro Pho,TV-Y7,2015.0,-1,2,False,2,7,0,1,False,False,False,False,False,False,Australia,TV Show,,176.0,0.0
+Johnny Castuciano,6.6,2953,tvSeries,23,"Action,Adventure,Animation",The Adventures of Puss in Boots,TV-Y7-FV,2016.0,78,1,True,3,7,0,1,True,False,False,False,False,True,,,,2929.0,3.0
+Brandon Vietti,7.4,15042,tvSeries,22,"Action,Adventure,Animation",The Batman,TV-Y7,2007.0,77,2,True,2,7,0,1,False,False,False,False,False,False,,,,,4.0
+Tony Collingwood,6.5,887,tvSeries,26,"Adventure,Animation,Comedy",The Cat in the Hat Knows a Lot About That!,TV-Y,2014.0,-1,1,False,1,2,0,1,False,False,False,False,False,False,"Canada, United Kingdom, United States",TV Show,2021-01-01,474.0,8.0
+Albert Calleros,5.6,44538,tvSeries,22,"Adventure,Animation,Comedy",The Cleveland Show,TV-14,2012.0,88,1,True,6,14,1,1,True,False,False,False,False,True,,,,8549.0,4.0
+Ian Barry,8.0,5831,tvSeries,57,"Crime,Drama,Mystery",The Doctor Blake Mysteries,TV-MA,2016.0,57,2,True,7,17,0,1,False,False,False,False,False,False,,,,4538.0,5.0
+Joanna Johnson,7.9,32450,tvSeries,60,"Drama,Family,Romance",The Fosters,TV-14,2016.0,73,1,True,6,14,1,1,True,False,False,False,False,True,,,,6048.0,5.0
+Simon Gibney,7.4,186,tvSeries,,"Family,Horror",The Furchester Hotel,TV-Y,2015.0,-1,2,False,1,2,0,1,False,False,False,False,False,False,"United Kingdom, United States",TV Show,2017-02-01,2990.0,
+Andy Devonshire,8.6,15480,tvSeries,60,"Game-Show,Reality-TV",The Great British Baking Show,TV-PG,2016.0,94,4,True,4,0,1,1,False,False,False,False,False,False,,,,5397.0,
+Chris Fisher,7.6,59899,tvSeries,60,"Drama,Fantasy,Mystery",The Magicians,TV-MA,2016.0,89,1,True,7,17,0,1,False,False,False,False,False,False,,,,3509.0,5.0
+Paul Feig,9.0,824554,tvSeries,22,Comedy,The Office (U.S.),TV-14,2012.0,97,5,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2016-01-01,10217.0,8.0
+Masakazu Higuchi,7.6,11971,tvSeries,23,"Action,Animation,Comedy",The Real Ghostbusters,TV-Y7,1990.0,65,4,True,2,7,0,1,False,False,False,False,False,False,,,,,5.0
+Yasuomi Umetsu,5.4,460,tvMiniSeries,23,"Animation,Fantasy",The Seven Deadly Sins,TV-14,2016.0,-1,1,False,6,14,1,1,True,False,False,False,False,True,,,,1205.0,0.0
+Peyo,5.9,1626,movie,89,"Animation,Comedy,Family",The Smurfs and the Magic Flute,G,1976.0,-1,4,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Janis Cimmermanis,6.2,110,movie,70,Animation,The Three Musketeers,G,2004.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,,
+Christopher Misiano,8.9,98653,tvSeries,42,Drama,The West Wing,TV-14,2005.0,79,1,True,6,14,1,1,True,False,False,False,False,True,United States,TV Show,2015-12-25,,7.0
+Adam Leon,6.5,6642,movie,82,"Adventure,Romance",Tramps,TV-MA,2017.0,-1,1,False,7,17,0,1,False,False,False,False,False,False,United States,Movie,2017-04-21,3598.0,
+David Hartman,6.0,1629,tvSeries,22,"Action,Adventure,Animation",Transformers: Robots in Disguise,TV-Y7,2016.0,-1,1,False,2,7,0,1,False,False,False,False,False,False,United States,TV Show,2018-09-08,7898.0,6.0
+Eugene Lee,8.0,10762,tvSeries,23,"Action,Adventure,Animation",Voltron: Legendary Defender,TV-Y7-FV,2017.0,-1,1,False,3,7,0,1,True,False,False,False,False,True,,,,3180.0,2.0
+Kevan Peterson,4.1,256,movie,92,Family,Wiener Dog Internationals,G,2015.0,-1,1,False,0,0,0,0,False,False,False,False,False,False,,,,632.0,
+Christopher Berkeley,8.6,50715,tvSeries,23,"Action,Adventure,Animation",Young Justice,TV-PG,2012.0,71,1,True,4,0,1,1,False,False,False,False,False,False,,,,6259.0,12.0
